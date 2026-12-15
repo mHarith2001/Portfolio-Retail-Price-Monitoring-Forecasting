@@ -1,0 +1,16 @@
+# Never committed (prep 06 §4). The * form lets data/raw/.gitkeep be tracked.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+# Belt and braces: no parquet anywhere (data/outputs/ uses CSV)
+*.parquet
+# Python and notebooks
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# OS and Google Drive
+Thumbs.db
+desktop.ini
+.DS_Store
