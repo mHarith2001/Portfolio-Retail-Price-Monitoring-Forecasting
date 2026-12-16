@@ -1,5 +1,7 @@
 # Portfolio Retail Price Monitoring Forecasting
 
+**Malaysian Retail Price Variance and Surveillance Targeting**
+
 > **Work in progress.** Structure only; no analysis has run yet. Sections marked
 > *to be written* are filled in as the build proceeds.
 
@@ -20,6 +22,9 @@ The monthly price files were downloaded on 2026-12-15 and match, byte for byte, 
 files first acquired on 2026-09-05. The two lookup files (items and premises) changed
 at the publisher between those dates; the analysis uses the 2026-12-15 versions. This
 mix of file versions is deliberate and recorded in the provenance files.
+
+The code and documentation in this repository are licensed under MIT (see `LICENSE`).
+That licence does not cover, and cannot relicense, the PriceCatcher data.
 
 ## What this analysis is NOT
 

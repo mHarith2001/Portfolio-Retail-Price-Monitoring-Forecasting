@@ -9,7 +9,11 @@ Rules implemented (each one closes a defect measured in the acquired files):
     repair_premise_lookup prep 02 §3.1   NaN drop -> integral assert -> int64 -> distinct assert
     strip_premise_type    prep 02 §3.2   'Pasar Basah' vs 'Pasar Basah '
     drop_orphan_items     prep 02 §1.4.2 drop item codes missing from the item lookup, log counts
-    load_window           prep 05 §0.2   monthly chunk loop: aggregate each month, never concat raw
+    drop_orphan_premises  same rule for premise codes missing from the premise lookup
+                          (decided 2026-12-16: one premise code is absent from the 2026-12-15 lookup)
+    drop_placeholder_premises  drop premise codes of 0 or below (the lookup's -1 "Unknown Premise"
+                          has no state), counted apart from unmatched premises (decided 2026-12-17)
+    load_window          prep 05 §0.2   monthly chunk loop: aggregate each month, never concat raw
 
 Self-check: python src/load.py
 """
@@ -75,19 +79,32 @@ def strip_premise_type(lp):
     return lp, before, lp["premise_type"].nunique()
 
 
-def drop_orphan_items(df, item_lookup):
-    """Return (rows whose item_code is in the item lookup, log dict)."""
-    orphan = ~df["item_code"].isin(item_lookup["item_code"])
-    dropped = int(orphan.sum())
-    kept = df[~orphan]
+def _drop(df, drop, key):
+    dropped = int(drop.sum())
+    kept = df[~drop]
     if len(kept) != len(df) - dropped:
-        raise ValueError("orphan drop does not reconcile; load halted")
+        raise ValueError(f"{key} drop does not reconcile; load halted")
     return kept, {
         "rows_in": len(df),
         "rows_dropped": dropped,
-        "orphan_codes": int(df.loc[orphan, "item_code"].nunique()),
+        "codes_dropped": int(df.loc[drop, key].nunique()),
         "dropped_pct": round(100 * dropped / len(df), 3) if len(df) else 0.0,
     }
+
+
+def drop_orphan_items(df, item_lookup):
+    """Return (rows whose item_code is in the item lookup, log dict)."""
+    return _drop(df, ~df["item_code"].isin(item_lookup["item_code"]), "item_code")
+
+
+def drop_placeholder_premises(df):
+    """Return (rows whose premise_code is above 0, log dict)."""
+    return _drop(df, df["premise_code"] <= 0, "premise_code")
+
+
+def drop_orphan_premises(df, premise_lookup):
+    """Return (rows whose premise_code is in the repaired premise lookup, log dict)."""
+    return _drop(df, ~df["premise_code"].isin(premise_lookup["premise_code"]), "premise_code")
 
 
 def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir=RAW_DIR):
@@ -104,15 +121,24 @@ def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir
     parts, log = [], []
     for period in months:
         table = pq.read_table(raw_dir / f"pc_{period}.parquet", columns=FACT_COLUMNS)
-        df, entry = drop_orphan_items(cast_fact(table, period).to_pandas(), item_lookup)
-        entry["premise_unmatched"] = int((~df["premise_code"].isin(premise_lookup["premise_code"])).sum())
+        df, items = drop_orphan_items(cast_fact(table, period).to_pandas(), item_lookup)
+        df, placeholders = drop_placeholder_premises(df)
+        df, premises = drop_orphan_premises(df, premise_lookup)
+        entry = {"period": period, "rows_in": items["rows_in"],
+                 "item_rows_dropped": items["rows_dropped"], "item_orphan_codes": items["codes_dropped"],
+                 "placeholder_premise_rows_dropped": placeholders["rows_dropped"],
+                 "premise_rows_dropped": premises["rows_dropped"], "premise_orphan_codes": premises["codes_dropped"],
+                 "rows_kept": len(df)}
+        if entry["rows_kept"] != (entry["rows_in"] - entry["item_rows_dropped"]
+                                  - entry["placeholder_premise_rows_dropped"] - entry["premise_rows_dropped"]):
+            raise ValueError(f"{period}: load does not reconcile; load halted")
         df = (df.merge(item_lookup[["item_code", *item_cols]], on="item_code", how="left", validate="many_to_one")
                 .merge(premise_lookup[["premise_code", *prem_cols]], on="premise_code", how="left",
                        validate="many_to_one"))
         for c in CATEGORY_COLUMNS:
             if c in df:
                 df[c] = df[c].astype("category")
-        entry.update(period=period, frame_mb=round(df.memory_usage(deep=True).sum() / 1e6, 1))
+        entry["frame_mb"] = round(df.memory_usage(deep=True).sum() / 1e6, 1)
         parts.append(aggregate(df, period))
         log.append(entry)
         del df, table
@@ -124,12 +150,12 @@ def _selftest():
 
     def month(period, date_type, code_type, dates):
         return pa.table({
-            "date": pa.array(dates, date_type), "premise_code": pa.array([1, 2], code_type),
-            "item_code": pa.array([10, 99], code_type), "price": pa.array([1.5, 2.0], pa.float64())})
+            "date": pa.array(dates, date_type), "premise_code": pa.array([1, 2, 3, -1], code_type),
+            "item_code": pa.array([10, 99, 10, 10], code_type), "price": pa.array([1.5, 2.0, 9.0, 4.0], pa.float64())})
 
-    ts = [datetime.datetime(2022, 3, 1), datetime.datetime(2022, 3, 31)]
+    ts = [datetime.datetime(2022, 3, d) for d in (1, 15, 20, 31)]
     out = cast_fact(month("2022-03", pa.timestamp("us"), pa.int32(), ts), "2022-03")
-    assert out.schema == TYPED and out["date"].to_pylist() == [datetime.date(2022, 3, 1), datetime.date(2022, 3, 31)]
+    assert out.schema == TYPED and out["date"].to_pylist() == [datetime.date(2022, 3, d) for d in (1, 15, 20, 31)]
     for bad in (lambda: cast_fact(month("2024-01", pa.timestamp("us"), pa.int64(), ts), "2024-01"),  # wrong variant
                 lambda: cast_fact(month("2022-02", pa.timestamp("us"), pa.int32(), ts), "2022-02")):  # D1.4
         try:
@@ -138,23 +164,29 @@ def _selftest():
         except ValueError:
             pass
 
-    lp = pd.DataFrame({"premise_code": [1.0, 2.0, None], "premise_type": ["Pasar Basah", "Pasar Basah ", None],
-                       "state": ["A", "B", None]})
+    # -1 mirrors the real lookup's "Unknown Premise" placeholder row (no state)
+    lp = pd.DataFrame({"premise_code": [1.0, 2.0, None, -1.0], "premise_type": ["Pasar Basah", "Pasar Basah ", None, None],
+                       "state": ["A", "B", None, None]})
     lp, nulls = repair_premise_lookup(lp)
-    assert nulls == 1 and lp["premise_code"].dtype == "int64" and list(lp["premise_code"]) == [1, 2]
+    assert nulls == 1 and lp["premise_code"].dtype == "int64" and list(lp["premise_code"]) == [1, 2, -1]
     lp, before, after = strip_premise_type(lp)
     assert (before, after) == (2, 1)
     il = pd.DataFrame({"item_code": [10], "unit": ["kg"]})
     kept, entry = drop_orphan_items(out.to_pandas(), il)
-    assert len(kept) == 1 and entry["rows_dropped"] == 1 and entry["orphan_codes"] == 1
+    assert len(kept) == 3 and entry["rows_dropped"] == 1 and entry["codes_dropped"] == 1
+    kept, entry = drop_placeholder_premises(kept)  # -1 is in the lookup, so only this rule removes it
+    assert list(kept["premise_code"]) == [1, 3] and entry["rows_dropped"] == 1 and entry["codes_dropped"] == 1
+    kept, entry = drop_orphan_premises(kept, lp)  # premise 3 is not in the lookup
+    assert list(kept["premise_code"]) == [1] and entry["rows_dropped"] == 1 and entry["codes_dropped"] == 1
 
     with tempfile.TemporaryDirectory() as d:
         pq.write_table(month("2024-05", pa.date32(), pa.int64(),
-                             [datetime.date(2024, 5, 2), datetime.date(2024, 5, 3)]), Path(d) / "pc_2024-05.parquet")
+                             [datetime.date(2024, 5, d) for d in (2, 3, 4, 5)]), Path(d) / "pc_2024-05.parquet")
         agg, log = load_window(["2024-05"], ["unit", "state"], lambda df, p: df.groupby(["state", "unit"],
                                observed=True)["price"].median().reset_index(), il, lp, raw_dir=Path(d))
     assert agg.to_dict("records") == [{"state": "A", "unit": "kg", "price": 1.5}]
-    assert log.loc[0, "rows_dropped"] == 1 and log.loc[0, "premise_unmatched"] == 0
+    assert log.loc[0, ["rows_in", "item_rows_dropped", "placeholder_premise_rows_dropped", "premise_rows_dropped",
+                       "rows_kept"]].tolist() == [4, 1, 1, 1, 1]
     print("load.py self-check: all assertions passed")
 
 
