@@ -14,6 +14,8 @@ Rules implemented (each one closes a defect measured in the acquired files):
     drop_placeholder_premises  drop premise codes of 0 or below (the lookup's -1 "Unknown Premise"
                           has no state), counted apart from unmatched premises (decided 2026-12-17)
     load_window          prep 05 §0.2   monthly chunk loop: aggregate each month, never concat raw
+    mask_source_gaps     prep 05 §0.5   2024-08 prices set missing for MINUMAN and PRODUK KEBERSIHAN
+                          (decided 2026-12-17); call it inside the aggregate, before any price measure
 
 Self-check: python src/load.py
 """
@@ -36,6 +38,8 @@ VARIANTS = {
     "2023-02+": ("date32[day]", "int64", "int64", "double"),
 }
 CATEGORY_COLUMNS = ["state", "unit", "item_group", "premise_type"]
+# source gaps: (period, item_group) whose prices are set missing before any price measure
+SOURCE_GAPS = {("2024-08", "MINUMAN"), ("2024-08", "PRODUK KEBERSIHAN")}
 
 
 def expected_variant(period):
@@ -145,6 +149,20 @@ def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir
     return pd.concat(parts, ignore_index=True), pd.DataFrame(log)
 
 
+def mask_source_gaps(df, period):
+    """Return (df with price set missing for gap groups in this period, rows masked per group).
+
+    Rows stay in the frame, so premise presence is unchanged; only prices go missing.
+    """
+    groups = sorted(g for p, g in SOURCE_GAPS if p == period)
+    if not groups:
+        return df, {}
+    hit = df["item_group"].isin(groups)
+    df = df.copy()
+    df.loc[hit, "price"] = float("nan")
+    return df, {g: int((df["item_group"] == g).sum()) for g in groups}
+
+
 def _selftest():
     import tempfile
 
@@ -187,6 +205,11 @@ def _selftest():
     assert agg.to_dict("records") == [{"state": "A", "unit": "kg", "price": 1.5}]
     assert log.loc[0, ["rows_in", "item_rows_dropped", "placeholder_premise_rows_dropped", "premise_rows_dropped",
                        "rows_kept"]].tolist() == [4, 1, 1, 1, 1]
+
+    g = pd.DataFrame({"item_group": ["MINUMAN", "MINUMAN", "BARANGAN SEGAR"], "price": [1.0, 2.0, 3.0]})
+    masked, n = mask_source_gaps(g, "2024-08")
+    assert n == {"MINUMAN": 2, "PRODUK KEBERSIHAN": 0} and masked["price"].isna().tolist() == [True, True, False] and len(masked) == 3
+    assert mask_source_gaps(g, "2024-07")[1] == {} and g["price"].notna().all()  # other months and the input untouched
     print("load.py self-check: all assertions passed")
 
 

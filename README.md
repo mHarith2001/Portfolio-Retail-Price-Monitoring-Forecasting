@@ -3,7 +3,8 @@
 *Malaysian Retail Price Variance and Surveillance Targeting*
 
 Work in progress: the data is downloaded and checked, the 24-item basket is fixed, and the
-premise panel is built. The price analysis has not started.
+premise panel is built. The first price measure, the spread between premises (Q1), is in
+review.
 
 ## The question
 
