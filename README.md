@@ -2,8 +2,8 @@
 
 *Malaysian Retail Price Variance and Surveillance Targeting*
 
-Work in progress: the data is downloaded and checked, and the 24-item basket is fixed. The
-price analysis has not started.
+Work in progress: the data is downloaded and checked, the 24-item basket is fixed, and the
+premise panel is built. The price analysis has not started.
 
 ## The question
 
@@ -37,6 +37,14 @@ How the 24 items were chosen: [`docs/basket_selection.md`](docs/basket_selection
 ## Did the forecast beat a naive baseline?
 
 ## How the panel was controlled
+
+PriceCatcher surveys a changing set of premises, and a change in which shops are surveyed
+can look like a change in prices. So every price question uses only the 1,350 premises
+surveyed in all 24 months of the window. That removes 25.9% of the premises, 9.4% of the
+price records and 21.0% of the item-premise pairs. All 16 states keep at least 15
+premises, but states kept their premises at very different rates, from 49.7% to 100%, so
+the state comparison runs on a geographically reshaped sample. Details:
+[`docs/panel_report.md`](docs/panel_report.md).
 
 ## Reproducing this
 

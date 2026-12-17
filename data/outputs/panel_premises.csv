@@ -1,0 +1,1823 @@
+premise_code,months_present,balanced,near_balanced,state
+2,24,True,True,Perak
+3,24,True,True,Melaka
+6,24,True,True,W.P. Putrajaya
+7,22,False,True,W.P. Putrajaya
+8,7,False,False,W.P. Putrajaya
+15,24,True,True,Perlis
+16,24,True,True,Perlis
+115,24,True,True,Negeri Sembilan
+136,24,True,True,W.P. Kuala Lumpur
+176,24,True,True,W.P. Kuala Lumpur
+183,24,True,True,Selangor
+234,24,True,True,Sabah
+239,24,True,True,Negeri Sembilan
+261,24,True,True,Negeri Sembilan
+322,24,True,True,Perak
+330,24,True,True,Selangor
+342,24,True,True,Perlis
+343,24,True,True,W.P. Labuan
+351,24,True,True,Kelantan
+354,24,True,True,Kedah
+361,24,True,True,Sarawak
+364,24,True,True,Sabah
+365,24,True,True,W.P. Labuan
+368,24,True,True,Kelantan
+371,24,True,True,Sarawak
+380,24,True,True,W.P. Putrajaya
+382,24,True,True,Kelantan
+387,24,True,True,W.P. Putrajaya
+394,24,True,True,Kelantan
+398,24,True,True,Kelantan
+424,24,True,True,W.P. Kuala Lumpur
+429,24,True,True,W.P. Kuala Lumpur
+431,24,True,True,Perak
+433,24,True,True,Perak
+434,24,True,True,Perak
+435,24,True,True,W.P. Kuala Lumpur
+438,24,True,True,Kelantan
+439,24,True,True,Kelantan
+480,24,True,True,Kelantan
+494,24,True,True,W.P. Kuala Lumpur
+506,24,True,True,W.P. Kuala Lumpur
+524,24,True,True,Kelantan
+527,24,True,True,Kelantan
+529,24,True,True,Kelantan
+569,24,True,True,Kelantan
+585,24,True,True,Johor
+587,24,True,True,Johor
+588,24,True,True,Johor
+589,24,True,True,Johor
+591,24,True,True,Johor
+598,24,True,True,Kelantan
+599,1,False,False,Johor
+600,24,True,True,Kelantan
+604,24,True,True,Kelantan
+633,24,True,True,W.P. Labuan
+638,24,True,True,Kelantan
+656,24,True,True,Negeri Sembilan
+660,24,True,True,Kelantan
+688,24,True,True,Kelantan
+693,24,True,True,Kelantan
+720,24,True,True,Kelantan
+725,24,True,True,Kelantan
+729,24,True,True,Kelantan
+739,24,True,True,Kelantan
+754,24,True,True,Sarawak
+758,24,True,True,Sarawak
+766,24,True,True,Kelantan
+777,24,True,True,Kelantan
+800,24,True,True,Kelantan
+803,24,True,True,Kelantan
+805,24,True,True,Kelantan
+811,24,True,True,Kelantan
+815,24,True,True,Kelantan
+820,24,True,True,Kelantan
+834,24,True,True,Sabah
+857,24,True,True,Sabah
+864,24,True,True,Johor
+873,24,True,True,Sabah
+890,24,True,True,Sabah
+900,19,False,True,Negeri Sembilan
+907,24,True,True,Negeri Sembilan
+930,24,True,True,Johor
+942,24,True,True,Johor
+955,24,True,True,Johor
+962,24,True,True,Johor
+1000,24,True,True,Sarawak
+1028,24,True,True,Sabah
+1032,24,True,True,Perak
+1043,24,True,True,Perak
+1046,24,True,True,Perak
+1053,24,True,True,Johor
+1054,24,True,True,Johor
+1107,24,True,True,Johor
+1117,24,True,True,Johor
+1121,24,True,True,Johor
+1133,24,True,True,Perak
+1134,24,True,True,Johor
+1135,24,True,True,Johor
+1137,24,True,True,Johor
+1139,24,True,True,Johor
+1140,24,True,True,Johor
+1143,24,True,True,Kedah
+1146,24,True,True,Kedah
+1148,24,True,True,Kedah
+1150,23,False,True,Perak
+1152,24,True,True,Pahang
+1164,24,True,True,Kedah
+1165,24,True,True,Kedah
+1168,23,False,True,Perak
+1170,24,True,True,Kedah
+1204,23,False,True,Perak
+1209,23,False,True,Perak
+1211,23,False,True,Perak
+1212,24,True,True,Kedah
+1227,11,False,False,Kedah
+1231,24,True,True,Kedah
+1259,24,True,True,Perak
+1262,3,False,False,Pahang
+1263,24,True,True,Perak
+1267,24,True,True,Perak
+1282,24,True,True,Perak
+1283,24,True,True,Sarawak
+1284,24,True,True,Perak
+1285,24,True,True,Sarawak
+1288,24,True,True,Sarawak
+1291,24,True,True,Sarawak
+1295,24,True,True,Sarawak
+1299,24,True,True,Sarawak
+1300,24,True,True,Sarawak
+1301,24,True,True,Sarawak
+1302,24,True,True,Sarawak
+1313,24,True,True,Sarawak
+1316,24,True,True,Sarawak
+1324,24,True,True,Johor
+1325,24,True,True,Johor
+1326,24,True,True,Perak
+1361,24,True,True,Johor
+1390,24,True,True,Perak
+1407,24,True,True,Kelantan
+1440,24,True,True,Kelantan
+1446,24,True,True,Kelantan
+1447,18,False,True,Kelantan
+1449,24,True,True,Kelantan
+1450,11,False,False,Kelantan
+1452,24,True,True,Kelantan
+1455,24,True,True,Kelantan
+1517,24,True,True,Kelantan
+1527,24,True,True,Melaka
+1576,11,False,False,Kelantan
+1584,24,True,True,Kelantan
+1597,24,True,True,Kelantan
+1607,24,True,True,Kelantan
+1609,24,True,True,Kelantan
+1610,24,True,True,Kelantan
+1612,20,False,True,Kelantan
+1634,24,True,True,Kelantan
+1644,20,False,True,Kelantan
+1649,24,True,True,Kelantan
+1652,24,True,True,Kelantan
+1660,24,True,True,Kelantan
+1665,24,True,True,Kelantan
+1713,24,True,True,Perak
+1714,24,True,True,Perak
+1718,24,True,True,Perak
+1728,24,True,True,Perlis
+1730,24,True,True,Perlis
+1734,24,True,True,Sarawak
+1736,24,True,True,Kelantan
+1737,24,True,True,Perak
+1739,24,True,True,Sarawak
+1742,24,True,True,Perlis
+1752,24,True,True,Perlis
+1756,24,True,True,Perak
+1758,24,True,True,Perlis
+1761,24,True,True,Sarawak
+1763,24,True,True,Perak
+1766,24,True,True,Perlis
+1769,24,True,True,Perlis
+1770,24,True,True,Perlis
+1771,24,True,True,Perlis
+1775,24,True,True,Perak
+1779,24,True,True,Perlis
+1783,24,True,True,Perak
+1789,24,True,True,Perlis
+1803,24,True,True,Perlis
+1811,24,True,True,Perlis
+1813,24,True,True,Perlis
+1814,24,True,True,Perlis
+1815,24,True,True,Sabah
+1826,24,True,True,Perak
+1844,24,True,True,Sarawak
+1847,24,True,True,Sabah
+1863,24,True,True,Sarawak
+1869,24,True,True,Sabah
+1872,24,True,True,Sabah
+1941,24,True,True,Sarawak
+1942,24,True,True,Sarawak
+1959,24,True,True,Pulau Pinang
+1960,24,True,True,Pulau Pinang
+1961,24,True,True,Pulau Pinang
+1962,24,True,True,Pulau Pinang
+1972,24,True,True,Pulau Pinang
+1980,24,True,True,Pulau Pinang
+2007,24,True,True,Pulau Pinang
+2020,24,True,True,Negeri Sembilan
+2028,24,True,True,Johor
+2034,24,True,True,Pulau Pinang
+2039,24,True,True,Pulau Pinang
+2048,24,True,True,Johor
+2062,24,True,True,Pulau Pinang
+2095,24,True,True,Pulau Pinang
+2109,24,True,True,Sabah
+2130,24,True,True,Pulau Pinang
+2158,24,True,True,Johor
+2161,24,True,True,Pulau Pinang
+2179,24,True,True,Pulau Pinang
+2190,24,True,True,Pulau Pinang
+2213,24,True,True,Pulau Pinang
+2214,24,True,True,Kelantan
+2216,24,True,True,Kelantan
+2221,24,True,True,Pulau Pinang
+2222,24,True,True,Pulau Pinang
+2230,24,True,True,Sabah
+2236,19,False,True,Sarawak
+2248,24,True,True,Sarawak
+2257,24,True,True,Perlis
+2270,24,True,True,Sarawak
+2280,24,True,True,Pulau Pinang
+2286,24,True,True,Kelantan
+2292,24,True,True,Pulau Pinang
+2333,24,True,True,Kelantan
+2364,17,False,False,Kelantan
+2373,12,False,False,Kelantan
+2450,24,True,True,Sabah
+2471,24,True,True,Johor
+2507,24,True,True,Sabah
+2510,24,True,True,Terengganu
+2517,24,True,True,Sabah
+2530,24,True,True,W.P. Kuala Lumpur
+2554,24,True,True,Sabah
+2560,24,True,True,Melaka
+2573,24,True,True,Negeri Sembilan
+2612,24,True,True,Negeri Sembilan
+2617,24,True,True,Sabah
+2623,24,True,True,Sabah
+2626,24,True,True,Sabah
+2629,24,True,True,Sarawak
+2637,24,True,True,Sabah
+2639,24,True,True,Sabah
+2641,24,True,True,Sabah
+2645,24,True,True,Kedah
+2649,24,True,True,Sabah
+2651,24,True,True,Kedah
+2657,24,True,True,Kedah
+2661,24,True,True,Kedah
+2663,24,True,True,Negeri Sembilan
+2665,24,True,True,Kedah
+2670,24,True,True,Negeri Sembilan
+2678,24,True,True,Kedah
+2685,24,True,True,Kedah
+2689,24,True,True,Kedah
+2700,24,True,True,Kedah
+2736,24,True,True,Negeri Sembilan
+2739,24,True,True,Kedah
+2743,21,False,True,Sabah
+2758,24,True,True,Kedah
+2772,24,True,True,Melaka
+2775,24,True,True,Perak
+2788,24,True,True,Negeri Sembilan
+2831,24,True,True,Sarawak
+2838,24,True,True,Perak
+2846,24,True,True,Sarawak
+2864,24,True,True,Terengganu
+2874,24,True,True,Terengganu
+2879,24,True,True,Sarawak
+2906,24,True,True,Sarawak
+2907,24,True,True,Johor
+2917,24,True,True,Johor
+2918,24,True,True,Kedah
+2925,24,True,True,Terengganu
+2930,24,True,True,Sarawak
+2946,11,False,False,Kedah
+2948,24,True,True,Kedah
+2952,24,True,True,Kedah
+2955,24,True,True,Kedah
+2959,24,True,True,Terengganu
+2983,24,True,True,Pahang
+2984,24,True,True,Terengganu
+2993,24,True,True,Kedah
+3002,24,True,True,Pahang
+3003,24,True,True,W.P. Kuala Lumpur
+3017,24,True,True,Kedah
+3019,16,False,False,Sabah
+3021,24,True,True,Kedah
+3023,24,True,True,W.P. Kuala Lumpur
+3024,24,True,True,Johor
+3041,24,True,True,Selangor
+3051,24,True,True,Kedah
+3053,24,True,True,Sabah
+3056,24,True,True,Sarawak
+3066,24,True,True,Sabah
+3078,24,True,True,W.P. Kuala Lumpur
+3103,24,True,True,Pahang
+3130,24,True,True,W.P. Kuala Lumpur
+3150,24,True,True,W.P. Kuala Lumpur
+3153,11,False,False,Kedah
+3165,11,False,False,Kedah
+3171,24,True,True,Kedah
+3178,24,True,True,Selangor
+3181,24,True,True,W.P. Kuala Lumpur
+3195,24,True,True,W.P. Kuala Lumpur
+3204,24,True,True,W.P. Kuala Lumpur
+3208,24,True,True,Kedah
+3211,24,True,True,W.P. Kuala Lumpur
+3214,24,True,True,Sarawak
+3245,24,True,True,Kelantan
+3251,24,True,True,Terengganu
+3254,24,True,True,Terengganu
+3256,24,True,True,Terengganu
+3261,24,True,True,Terengganu
+3265,24,True,True,Terengganu
+3270,24,True,True,Sabah
+3274,24,True,True,Sabah
+3302,24,True,True,Selangor
+3304,24,True,True,Perak
+3305,24,True,True,W.P. Kuala Lumpur
+3318,19,False,True,Selangor
+3336,24,True,True,Selangor
+3339,24,True,True,Perak
+3344,24,True,True,Perak
+3346,24,True,True,Perak
+3359,24,True,True,Johor
+3366,24,True,True,W.P. Kuala Lumpur
+3381,17,False,False,Negeri Sembilan
+3383,24,True,True,Perak
+3399,24,True,True,Selangor
+3424,24,True,True,Negeri Sembilan
+3438,24,True,True,W.P. Kuala Lumpur
+3444,24,True,True,Pahang
+3517,24,True,True,Pahang
+3528,24,True,True,W.P. Kuala Lumpur
+3531,24,True,True,W.P. Labuan
+3541,24,True,True,Selangor
+3558,24,True,True,Selangor
+3575,24,True,True,Selangor
+3587,24,True,True,Melaka
+3588,24,True,True,Melaka
+3662,24,True,True,Selangor
+3686,4,False,False,Negeri Sembilan
+3692,24,True,True,Selangor
+3694,24,True,True,Sabah
+3702,24,True,True,Sabah
+3722,24,True,True,Sabah
+3725,24,True,True,Sabah
+3727,24,True,True,W.P. Kuala Lumpur
+3739,24,True,True,Sabah
+3770,24,True,True,Terengganu
+3786,16,False,False,Pahang
+3805,24,True,True,Terengganu
+3837,24,True,True,Sarawak
+3838,24,True,True,Sarawak
+3845,24,True,True,Sabah
+3856,12,False,False,Pulau Pinang
+3861,24,True,True,Terengganu
+3870,24,True,True,Sabah
+3901,24,True,True,Selangor
+3904,24,True,True,Selangor
+3908,24,True,True,Selangor
+3909,24,True,True,Selangor
+3936,24,True,True,Kedah
+3939,24,True,True,Sarawak
+3984,24,True,True,Pulau Pinang
+4015,24,True,True,Selangor
+4057,24,True,True,Pulau Pinang
+4069,24,True,True,Selangor
+4081,24,True,True,W.P. Kuala Lumpur
+4083,14,False,False,Pulau Pinang
+4088,24,True,True,Kedah
+4097,24,True,True,W.P. Kuala Lumpur
+4101,9,False,False,Pulau Pinang
+4106,24,True,True,Pulau Pinang
+4110,24,True,True,Kedah
+4115,11,False,False,Kedah
+4118,24,True,True,Pulau Pinang
+4119,11,False,False,Kedah
+4129,24,True,True,Kedah
+4148,24,True,True,Pulau Pinang
+4169,24,True,True,Sarawak
+4172,24,True,True,Sarawak
+4177,24,True,True,Pulau Pinang
+4181,24,True,True,Kedah
+4191,24,True,True,Kedah
+4195,24,True,True,Selangor
+4197,24,True,True,Selangor
+4203,24,True,True,Pulau Pinang
+4205,24,True,True,Pahang
+4228,10,False,False,Pulau Pinang
+4231,24,True,True,Pulau Pinang
+4234,24,True,True,Pulau Pinang
+4296,24,True,True,Pahang
+4299,24,True,True,Pulau Pinang
+4302,24,True,True,Sabah
+4303,24,True,True,Sarawak
+4304,24,True,True,Pahang
+4313,24,True,True,Sabah
+4315,24,True,True,Pahang
+4324,24,True,True,Perak
+4340,23,False,True,Sarawak
+4377,24,True,True,Pulau Pinang
+4387,24,True,True,Pulau Pinang
+4454,24,True,True,Terengganu
+4470,24,True,True,Pulau Pinang
+4473,24,True,True,Pulau Pinang
+4496,24,True,True,Pulau Pinang
+4501,24,True,True,Pulau Pinang
+4505,24,True,True,Pulau Pinang
+4507,24,True,True,Pulau Pinang
+4511,24,True,True,Pulau Pinang
+4530,24,True,True,Pulau Pinang
+4547,24,True,True,Pulau Pinang
+4573,19,False,True,Pulau Pinang
+4582,24,True,True,Pahang
+4591,24,True,True,Sarawak
+4593,24,True,True,Pulau Pinang
+4619,15,False,False,Pahang
+4633,24,True,True,Pulau Pinang
+4637,24,True,True,Kedah
+4647,24,True,True,Kedah
+4648,24,True,True,Kedah
+4654,11,False,False,Kedah
+4655,24,True,True,Kedah
+4657,24,True,True,Kedah
+4658,24,True,True,Kedah
+4660,24,True,True,Kedah
+4661,11,False,False,Kedah
+4662,24,True,True,Kedah
+4664,24,True,True,Sarawak
+4666,24,True,True,Sarawak
+4667,24,True,True,Sarawak
+4696,24,True,True,Terengganu
+4767,24,True,True,Kelantan
+4812,24,True,True,Terengganu
+4815,24,True,True,Terengganu
+4936,24,True,True,Sarawak
+4970,24,True,True,Pulau Pinang
+4981,24,True,True,Sarawak
+5003,24,True,True,Sarawak
+5058,24,True,True,Melaka
+5072,24,True,True,W.P. Kuala Lumpur
+5086,24,True,True,Melaka
+5093,24,True,True,W.P. Kuala Lumpur
+5102,24,True,True,W.P. Kuala Lumpur
+5137,24,True,True,W.P. Kuala Lumpur
+5161,24,True,True,Johor
+5179,24,True,True,Selangor
+5190,24,True,True,Pulau Pinang
+5204,24,True,True,Pulau Pinang
+5205,24,True,True,Negeri Sembilan
+5206,24,True,True,Negeri Sembilan
+5218,24,True,True,Sarawak
+5219,24,True,True,Sarawak
+5221,24,True,True,Pahang
+5230,24,True,True,Negeri Sembilan
+5234,24,True,True,Sarawak
+5257,24,True,True,Selangor
+5260,24,True,True,W.P. Kuala Lumpur
+5274,24,True,True,Selangor
+5278,24,True,True,W.P. Putrajaya
+5282,24,True,True,W.P. Labuan
+5302,24,True,True,W.P. Kuala Lumpur
+5304,24,True,True,Sarawak
+5309,24,True,True,Pahang
+5311,24,True,True,Pahang
+5316,24,True,True,Pahang
+5325,24,True,True,Pulau Pinang
+5348,24,True,True,Sarawak
+5355,24,True,True,W.P. Kuala Lumpur
+5360,24,True,True,Perak
+5377,24,True,True,Terengganu
+5379,24,True,True,Sarawak
+5414,24,True,True,Selangor
+5416,24,True,True,Pahang
+5433,24,True,True,Pahang
+5434,24,True,True,Pahang
+5448,24,True,True,Pahang
+5483,24,True,True,Kedah
+5488,24,True,True,Terengganu
+5516,24,True,True,Sarawak
+5532,24,True,True,Selangor
+5678,15,False,False,Sarawak
+5816,24,True,True,Kelantan
+5823,24,True,True,Selangor
+5827,24,True,True,Selangor
+5836,24,True,True,Perak
+5838,24,True,True,Melaka
+5857,24,True,True,Melaka
+5859,24,True,True,Melaka
+5870,24,True,True,Melaka
+5880,24,True,True,Pulau Pinang
+5889,24,True,True,Sarawak
+5895,24,True,True,Selangor
+5897,24,True,True,Melaka
+5980,24,True,True,Selangor
+6016,24,True,True,Terengganu
+6039,24,True,True,Perak
+6101,24,True,True,Perak
+6136,24,True,True,Sarawak
+6140,24,True,True,Sarawak
+6143,24,True,True,Sarawak
+6177,24,True,True,Sarawak
+6206,24,True,True,Sarawak
+6342,24,True,True,Perak
+6437,24,True,True,Sarawak
+6504,16,False,False,Pahang
+6515,24,True,True,Sarawak
+6525,24,True,True,Selangor
+6609,24,True,True,Pulau Pinang
+6663,24,True,True,Terengganu
+6676,24,True,True,Sarawak
+6711,24,True,True,Sarawak
+6772,24,True,True,Negeri Sembilan
+6871,24,True,True,Johor
+6899,24,True,True,Pahang
+6931,24,True,True,Perak
+6941,24,True,True,Selangor
+6961,24,True,True,Terengganu
+7008,24,True,True,Sarawak
+7014,24,True,True,Perak
+7040,24,True,True,Selangor
+7192,24,True,True,Perak
+7260,24,True,True,Pulau Pinang
+7262,24,True,True,Johor
+7280,24,True,True,Johor
+7283,24,True,True,Selangor
+7349,24,True,True,Kelantan
+7472,24,True,True,Selangor
+7473,24,True,True,Selangor
+7826,24,True,True,Terengganu
+7832,24,True,True,Terengganu
+7922,24,True,True,Terengganu
+7961,24,True,True,Kelantan
+7983,24,True,True,Terengganu
+7995,24,True,True,Pulau Pinang
+7997,24,True,True,Terengganu
+8176,24,True,True,Terengganu
+8205,7,False,False,Johor
+8359,24,True,True,Terengganu
+8539,24,True,True,Sabah
+8544,24,True,True,Sabah
+8571,23,False,True,Kelantan
+8582,24,True,True,Kelantan
+8614,24,True,True,Selangor
+8616,24,True,True,W.P. Kuala Lumpur
+8678,24,True,True,Pulau Pinang
+8747,24,True,True,Kedah
+8754,10,False,False,Sarawak
+8757,24,True,True,Kelantan
+8908,24,True,True,Pahang
+8915,24,True,True,Selangor
+9050,24,True,True,Kelantan
+9051,24,True,True,Perak
+9099,11,False,False,Johor
+9100,24,True,True,Johor
+9110,16,False,False,Johor
+9116,7,False,False,Johor
+9118,24,True,True,Johor
+9214,24,True,True,Selangor
+9239,24,True,True,Johor
+9250,24,True,True,Johor
+9252,24,True,True,Johor
+9258,24,True,True,Johor
+9259,24,True,True,Johor
+9410,24,True,True,W.P. Kuala Lumpur
+9488,24,True,True,Pulau Pinang
+9545,24,True,True,Johor
+9548,24,True,True,Selangor
+9604,16,False,False,Pahang
+9787,24,True,True,Perak
+9827,24,True,True,Kelantan
+9871,24,True,True,Pulau Pinang
+9933,24,True,True,Sabah
+9944,24,True,True,Perak
+10053,24,True,True,Perlis
+10131,24,True,True,Pulau Pinang
+10197,24,True,True,Perak
+10203,24,True,True,Selangor
+10214,24,True,True,Pahang
+10230,24,True,True,Kelantan
+10478,23,False,True,Sarawak
+10715,24,True,True,Melaka
+10720,24,True,True,Sabah
+10750,24,True,True,Sabah
+10757,24,True,True,Selangor
+10850,24,True,True,W.P. Kuala Lumpur
+10853,24,True,True,W.P. Kuala Lumpur
+10854,24,True,True,W.P. Kuala Lumpur
+10855,24,True,True,W.P. Kuala Lumpur
+10862,24,True,True,W.P. Kuala Lumpur
+10935,24,True,True,Perlis
+10975,24,True,True,Perak
+11136,2,False,False,Selangor
+11222,24,True,True,Melaka
+11235,14,False,False,Sarawak
+11257,24,True,True,Selangor
+11332,24,True,True,Sarawak
+11423,24,True,True,W.P. Putrajaya
+11479,24,True,True,Pahang
+11509,24,True,True,Negeri Sembilan
+11511,24,True,True,Kedah
+11512,24,True,True,Kedah
+11513,24,True,True,Terengganu
+11517,24,True,True,Kedah
+11518,24,True,True,W.P. Kuala Lumpur
+11523,24,True,True,Sarawak
+11524,24,True,True,Sarawak
+11530,24,True,True,Kedah
+11536,24,True,True,Sarawak
+11537,24,True,True,Sarawak
+11538,24,True,True,Sabah
+11540,24,True,True,Perak
+11543,24,True,True,W.P. Labuan
+11545,24,True,True,Pahang
+11546,24,True,True,Sarawak
+11547,24,True,True,Sarawak
+11550,24,True,True,Sabah
+11551,24,True,True,Kelantan
+11554,24,True,True,Sabah
+11556,24,True,True,Sabah
+11558,22,False,True,Kelantan
+11564,24,True,True,W.P. Kuala Lumpur
+11566,24,True,True,W.P. Kuala Lumpur
+11567,24,True,True,W.P. Kuala Lumpur
+11568,24,True,True,W.P. Kuala Lumpur
+11569,24,True,True,W.P. Kuala Lumpur
+11571,24,True,True,W.P. Kuala Lumpur
+11572,24,True,True,W.P. Kuala Lumpur
+11577,24,True,True,Kedah
+11580,24,True,True,W.P. Kuala Lumpur
+11581,24,True,True,W.P. Kuala Lumpur
+11586,24,True,True,Pahang
+11587,24,True,True,W.P. Labuan
+11588,24,True,True,Kedah
+11590,24,True,True,Kedah
+11595,24,True,True,Selangor
+11614,24,True,True,W.P. Kuala Lumpur
+11616,24,True,True,Perak
+11617,24,True,True,Kelantan
+11618,24,True,True,W.P. Kuala Lumpur
+11619,24,True,True,Johor
+11621,24,True,True,Johor
+11622,24,True,True,W.P. Kuala Lumpur
+11623,24,True,True,W.P. Kuala Lumpur
+11624,24,True,True,W.P. Kuala Lumpur
+11626,3,False,False,Sabah
+11627,24,True,True,Johor
+11630,24,True,True,W.P. Kuala Lumpur
+11631,24,True,True,Selangor
+11632,24,True,True,Sabah
+11633,24,True,True,Sabah
+11652,24,True,True,W.P. Kuala Lumpur
+11655,24,True,True,W.P. Kuala Lumpur
+11656,24,True,True,W.P. Kuala Lumpur
+11658,11,False,False,Kelantan
+11660,24,True,True,Negeri Sembilan
+11664,24,True,True,Kedah
+11669,24,True,True,Johor
+11677,24,True,True,Kelantan
+11699,24,True,True,Johor
+11703,24,True,True,Pulau Pinang
+11711,24,True,True,Sabah
+11712,24,True,True,Sarawak
+11716,24,True,True,Sabah
+11718,24,True,True,Perlis
+11726,24,True,True,Sabah
+11727,24,True,True,Sabah
+11728,24,True,True,Negeri Sembilan
+11737,24,True,True,Negeri Sembilan
+11747,24,True,True,Sabah
+11748,24,True,True,Perlis
+11749,24,True,True,Perlis
+11750,24,True,True,Pahang
+11753,24,True,True,Pahang
+11772,24,True,True,Sarawak
+11786,24,True,True,Melaka
+11805,24,True,True,Negeri Sembilan
+11829,2,False,False,Selangor
+11836,7,False,False,Terengganu
+11844,24,True,True,Terengganu
+11853,24,True,True,Terengganu
+11874,24,True,True,Terengganu
+11893,24,True,True,Kelantan
+11894,24,True,True,W.P. Labuan
+11925,24,True,True,Negeri Sembilan
+11956,24,True,True,Pulau Pinang
+12000,24,True,True,Kelantan
+12002,24,True,True,Pahang
+12024,24,True,True,Pulau Pinang
+12025,24,True,True,Pulau Pinang
+12028,24,True,True,Pulau Pinang
+12077,17,False,False,Sarawak
+12165,24,True,True,W.P. Kuala Lumpur
+12307,14,False,False,Pulau Pinang
+12352,24,True,True,Perak
+12587,9,False,False,Pulau Pinang
+12691,24,True,True,Perlis
+12713,24,True,True,Negeri Sembilan
+12740,24,True,True,Johor
+12742,24,True,True,Johor
+12743,24,True,True,Johor
+12745,24,True,True,Johor
+12750,24,True,True,Kedah
+12755,24,True,True,Johor
+12759,24,True,True,W.P. Kuala Lumpur
+12761,24,True,True,Sabah
+12762,24,True,True,Sabah
+13081,24,True,True,Johor
+13120,24,True,True,Johor
+13283,24,True,True,Kedah
+13369,24,True,True,Sarawak
+13475,24,True,True,Kelantan
+13480,24,True,True,Terengganu
+13490,24,True,True,Terengganu
+13526,14,False,False,Selangor
+13535,24,True,True,Perak
+13627,24,True,True,Kelantan
+13715,24,True,True,Kelantan
+13729,24,True,True,Kelantan
+13782,24,True,True,Johor
+13788,24,True,True,Negeri Sembilan
+13790,24,True,True,Pulau Pinang
+13791,24,True,True,Negeri Sembilan
+13903,24,True,True,Johor
+13904,24,True,True,Terengganu
+13941,24,True,True,Perlis
+13949,24,True,True,W.P. Kuala Lumpur
+14108,24,True,True,Sarawak
+14150,24,True,True,Pulau Pinang
+14213,24,True,True,W.P. Kuala Lumpur
+14237,24,True,True,Perak
+14302,20,False,True,Kelantan
+14332,24,True,True,Pahang
+14371,24,True,True,Pulau Pinang
+14384,24,True,True,Sarawak
+14406,24,True,True,Kelantan
+14455,24,True,True,W.P. Kuala Lumpur
+14474,24,True,True,Pulau Pinang
+14531,24,True,True,Sarawak
+14564,24,True,True,Terengganu
+14621,24,True,True,Perak
+14657,24,True,True,Pulau Pinang
+14660,14,False,False,Pulau Pinang
+14661,24,True,True,Selangor
+14662,24,True,True,Selangor
+14739,24,True,True,Sarawak
+14755,24,True,True,W.P. Kuala Lumpur
+14759,24,True,True,Perak
+14783,24,True,True,Perlis
+14795,5,False,False,Selangor
+14803,24,True,True,Selangor
+14807,24,True,True,Perak
+14811,24,True,True,Negeri Sembilan
+14824,24,True,True,W.P. Kuala Lumpur
+14832,24,True,True,W.P. Kuala Lumpur
+14840,24,True,True,Pahang
+14863,24,True,True,Sabah
+14867,24,True,True,Melaka
+14869,24,True,True,Negeri Sembilan
+14883,11,False,False,Pulau Pinang
+14944,24,True,True,Pahang
+14958,24,True,True,Perlis
+14964,24,True,True,Pahang
+15069,24,True,True,Sarawak
+15081,24,True,True,Pulau Pinang
+15092,24,True,True,Kedah
+15112,24,True,True,Terengganu
+15118,24,True,True,Pahang
+15119,15,False,False,Pahang
+15123,24,True,True,Pulau Pinang
+15192,24,True,True,Kelantan
+15201,24,True,True,Kelantan
+15284,24,True,True,Terengganu
+15376,24,True,True,Terengganu
+15382,24,True,True,Negeri Sembilan
+15389,24,True,True,W.P. Kuala Lumpur
+15411,17,False,False,Perak
+15427,24,True,True,Kedah
+15458,24,True,True,W.P. Putrajaya
+15476,24,True,True,Pahang
+15503,24,True,True,Kelantan
+15504,24,True,True,Kelantan
+15524,24,True,True,Johor
+15525,24,True,True,Perak
+15531,24,True,True,W.P. Labuan
+15535,24,True,True,Pulau Pinang
+15536,24,True,True,Pulau Pinang
+15537,24,True,True,Negeri Sembilan
+15553,24,True,True,Terengganu
+15556,8,False,False,Sarawak
+15563,24,True,True,Kelantan
+15575,24,True,True,Sarawak
+15576,24,True,True,Terengganu
+15578,24,True,True,Melaka
+15581,24,True,True,W.P. Kuala Lumpur
+15606,24,True,True,Johor
+15653,24,True,True,W.P. Kuala Lumpur
+15655,23,False,True,Kelantan
+15664,24,True,True,Pahang
+15699,24,True,True,Kedah
+15701,11,False,False,Kedah
+15707,24,True,True,Johor
+15714,24,True,True,W.P. Kuala Lumpur
+15750,24,True,True,Selangor
+15763,24,True,True,Kelantan
+15782,24,True,True,Kedah
+15783,24,True,True,Kedah
+15785,24,True,True,Kedah
+15786,24,True,True,W.P. Labuan
+15820,24,True,True,Sabah
+15826,24,True,True,Kedah
+15827,24,True,True,Kedah
+15880,24,True,True,Terengganu
+15881,24,True,True,Terengganu
+15903,24,True,True,Perak
+15917,24,True,True,Terengganu
+15924,5,False,False,Selangor
+15926,24,True,True,Terengganu
+15936,24,True,True,Kelantan
+15948,24,True,True,Kedah
+15949,24,True,True,Kedah
+15950,24,True,True,Kedah
+15952,24,True,True,Kedah
+15953,24,True,True,Kedah
+15954,24,True,True,Kedah
+15955,24,True,True,Kedah
+15956,24,True,True,Kedah
+15959,24,True,True,Kedah
+15960,23,False,True,Sarawak
+15964,24,True,True,Terengganu
+15965,24,True,True,Terengganu
+15976,24,True,True,Perak
+16035,24,True,True,Kelantan
+16077,24,True,True,Sarawak
+16078,24,True,True,Sarawak
+16079,24,True,True,Sarawak
+16087,24,True,True,Perak
+16088,24,True,True,Perak
+16090,24,True,True,Melaka
+16092,24,True,True,Melaka
+16104,24,True,True,Terengganu
+16157,24,True,True,Johor
+16169,22,False,True,W.P. Kuala Lumpur
+16191,24,True,True,Kelantan
+16193,24,True,True,Sabah
+16195,24,True,True,Sabah
+16227,24,True,True,Kedah
+16228,24,True,True,Kedah
+16233,24,True,True,W.P. Putrajaya
+16261,20,False,True,Kelantan
+16263,24,True,True,Kelantan
+16266,24,True,True,Kelantan
+16267,24,True,True,Kelantan
+16276,24,True,True,Kelantan
+16286,24,True,True,Pulau Pinang
+16317,24,True,True,Negeri Sembilan
+16343,24,True,True,Pahang
+16353,24,True,True,W.P. Kuala Lumpur
+16356,24,True,True,Johor
+16383,24,True,True,Sabah
+16384,7,False,False,Perak
+16386,24,True,True,Pahang
+16388,24,True,True,Johor
+16389,24,True,True,Negeri Sembilan
+16391,24,True,True,Negeri Sembilan
+16394,20,False,True,Sabah
+16395,11,False,False,Kedah
+16460,24,True,True,Kelantan
+16467,24,True,True,Kelantan
+16472,24,True,True,Sarawak
+16482,24,True,True,Selangor
+16483,24,True,True,Selangor
+16489,10,False,False,W.P. Kuala Lumpur
+16494,24,True,True,Pulau Pinang
+16509,24,True,True,Sarawak
+16512,24,True,True,Pulau Pinang
+16519,24,True,True,Sarawak
+16522,22,False,True,Sarawak
+16547,24,True,True,Negeri Sembilan
+16548,24,True,True,Perlis
+16554,24,True,True,Sabah
+16678,24,True,True,Kelantan
+16702,24,True,True,Kedah
+16707,24,True,True,Kelantan
+16708,20,False,True,Kelantan
+16744,11,False,False,Kedah
+16784,24,True,True,Kelantan
+16797,11,False,False,Kedah
+16798,24,True,True,Kelantan
+16801,24,True,True,Kedah
+16813,24,True,True,Johor
+16822,21,False,True,Terengganu
+16823,21,False,True,Terengganu
+16826,24,True,True,Terengganu
+16922,24,True,True,Negeri Sembilan
+16927,24,True,True,Sarawak
+16990,23,False,True,Kelantan
+16995,24,True,True,Perak
+16996,8,False,False,Perak
+17003,23,False,True,Negeri Sembilan
+17009,24,True,True,Kelantan
+17020,24,True,True,Perak
+17035,24,True,True,Johor
+17036,24,True,True,Perak
+17037,24,True,True,Perak
+17038,24,True,True,Perak
+17039,24,True,True,Perak
+17046,24,True,True,Perak
+17095,24,True,True,Johor
+17096,24,True,True,Johor
+17097,24,True,True,Kedah
+17098,24,True,True,Sabah
+17100,24,True,True,Johor
+17101,24,True,True,Johor
+17102,24,True,True,Johor
+17128,24,True,True,Pulau Pinang
+17139,9,False,False,Johor
+17141,24,True,True,Johor
+17147,24,True,True,Johor
+17148,24,True,True,Johor
+17149,24,True,True,Perak
+17152,24,True,True,Sabah
+17162,24,True,True,Johor
+17167,24,True,True,Perak
+17168,24,True,True,Selangor
+17174,24,True,True,Johor
+17179,24,True,True,W.P. Labuan
+17180,24,True,True,W.P. Labuan
+17184,11,False,False,Johor
+17185,10,False,False,Johor
+17186,12,False,False,Johor
+17187,9,False,False,Johor
+17188,24,True,True,Terengganu
+17189,24,True,True,Terengganu
+17195,24,True,True,W.P. Kuala Lumpur
+17202,24,True,True,W.P. Kuala Lumpur
+17204,24,True,True,W.P. Kuala Lumpur
+17205,24,True,True,Negeri Sembilan
+17208,24,True,True,Negeri Sembilan
+17211,24,True,True,W.P. Kuala Lumpur
+17212,24,True,True,W.P. Kuala Lumpur
+17213,24,True,True,Negeri Sembilan
+17217,24,True,True,Kelantan
+17228,24,True,True,Kedah
+17236,24,True,True,Sarawak
+17262,17,False,False,Sabah
+17263,24,True,True,Sabah
+17275,24,True,True,Pulau Pinang
+17280,24,True,True,Sabah
+17292,24,True,True,Sabah
+17293,19,False,True,Sabah
+17294,24,True,True,Sabah
+17295,2,False,False,Sabah
+17296,24,True,True,Sabah
+17297,24,True,True,Sabah
+17298,24,True,True,Sabah
+17308,24,True,True,Sabah
+17313,24,True,True,Sarawak
+17329,24,True,True,Sabah
+17330,24,True,True,Pahang
+17332,24,True,True,Pahang
+17361,24,True,True,Kelantan
+17364,24,True,True,W.P. Labuan
+17365,24,True,True,W.P. Labuan
+17370,24,True,True,W.P. Kuala Lumpur
+17371,23,False,True,Perak
+17386,24,True,True,Pulau Pinang
+17391,24,True,True,Kelantan
+17395,24,True,True,Sabah
+17399,24,True,True,Perak
+17402,24,True,True,Pulau Pinang
+17403,24,True,True,Pulau Pinang
+17422,24,True,True,Terengganu
+17426,24,True,True,Sarawak
+17428,24,True,True,Kelantan
+17429,7,False,False,W.P. Putrajaya
+17450,11,False,False,Kedah
+17460,24,True,True,Pahang
+17461,24,True,True,Pahang
+17463,24,True,True,W.P. Putrajaya
+17464,24,True,True,W.P. Putrajaya
+17466,24,True,True,Pulau Pinang
+17488,24,True,True,Sabah
+17522,24,True,True,Pulau Pinang
+17532,24,True,True,W.P. Kuala Lumpur
+17533,24,True,True,Terengganu
+17534,24,True,True,Terengganu
+17537,24,True,True,Terengganu
+17544,24,True,True,Kedah
+17554,24,True,True,Pahang
+17559,24,True,True,Sabah
+17560,24,True,True,Sarawak
+17561,24,True,True,Perlis
+17563,24,True,True,Perlis
+17565,24,True,True,Terengganu
+17566,24,True,True,Terengganu
+17571,24,True,True,Sarawak
+17572,24,True,True,Pulau Pinang
+17590,24,True,True,W.P. Kuala Lumpur
+17592,24,True,True,W.P. Kuala Lumpur
+17599,17,False,False,Negeri Sembilan
+17609,24,True,True,Selangor
+17624,24,True,True,W.P. Kuala Lumpur
+17632,17,False,False,W.P. Putrajaya
+17633,24,True,True,Sabah
+17634,24,True,True,Sabah
+17635,24,True,True,Sabah
+17636,24,True,True,Perak
+17637,24,True,True,Kelantan
+17638,24,True,True,Kelantan
+17641,24,True,True,Terengganu
+17649,24,True,True,W.P. Kuala Lumpur
+17651,24,True,True,Perak
+17652,24,True,True,Perlis
+17654,24,True,True,Perlis
+17657,24,True,True,Pahang
+17671,24,True,True,Terengganu
+17685,24,True,True,Terengganu
+17686,24,True,True,Terengganu
+17693,24,True,True,Terengganu
+17694,24,True,True,Terengganu
+17695,24,True,True,Sabah
+17696,24,True,True,Sabah
+17697,24,True,True,Kelantan
+17698,24,True,True,Sabah
+17700,24,True,True,Sabah
+17703,24,True,True,Sarawak
+17707,24,True,True,Sarawak
+17710,24,True,True,Sabah
+17712,24,True,True,W.P. Kuala Lumpur
+17713,24,True,True,W.P. Kuala Lumpur
+17718,2,False,False,W.P. Kuala Lumpur
+17719,15,False,False,W.P. Kuala Lumpur
+17720,24,True,True,W.P. Kuala Lumpur
+17723,24,True,True,W.P. Kuala Lumpur
+17724,24,True,True,W.P. Kuala Lumpur
+17725,24,True,True,W.P. Kuala Lumpur
+17726,23,False,True,Sarawak
+17727,23,False,True,Sarawak
+17728,24,True,True,Sarawak
+17730,24,True,True,Terengganu
+17731,24,True,True,Terengganu
+17734,24,True,True,Pahang
+17741,24,True,True,Kelantan
+17744,24,True,True,Perlis
+17745,19,False,True,Pulau Pinang
+17764,24,True,True,W.P. Kuala Lumpur
+17767,24,True,True,Pulau Pinang
+17771,24,True,True,Kelantan
+17774,24,True,True,Johor
+17775,24,True,True,Johor
+17777,24,True,True,Kelantan
+17778,24,True,True,W.P. Kuala Lumpur
+17780,24,True,True,W.P. Kuala Lumpur
+17785,14,False,False,W.P. Kuala Lumpur
+17786,24,True,True,Kelantan
+17788,24,True,True,Selangor
+17789,24,True,True,Sabah
+17790,24,True,True,W.P. Kuala Lumpur
+17796,24,True,True,Kelantan
+17797,24,True,True,W.P. Kuala Lumpur
+17798,24,True,True,Kelantan
+17799,24,True,True,Sabah
+17800,24,True,True,Terengganu
+17802,24,True,True,Kelantan
+17828,24,True,True,Sarawak
+17831,24,True,True,Sabah
+17835,24,True,True,Sarawak
+17839,24,True,True,Sarawak
+17844,24,True,True,Sarawak
+17849,24,True,True,Sabah
+17851,24,True,True,Sabah
+17852,24,True,True,Sabah
+17853,24,True,True,Sabah
+17854,24,True,True,Sabah
+17855,21,False,True,Sabah
+17856,24,True,True,Sabah
+17858,24,True,True,Sabah
+17859,24,True,True,Johor
+17860,24,True,True,Sarawak
+17861,24,True,True,Pulau Pinang
+17863,24,True,True,Kelantan
+17864,24,True,True,Kelantan
+17865,24,True,True,Sarawak
+17866,22,False,True,Sarawak
+17869,24,True,True,Sarawak
+17870,24,True,True,Sarawak
+17871,24,True,True,Johor
+17872,24,True,True,Johor
+17873,24,True,True,Selangor
+17874,24,True,True,Selangor
+17876,24,True,True,Sarawak
+17877,24,True,True,Sarawak
+17878,24,True,True,Sarawak
+17880,24,True,True,Sarawak
+17881,24,True,True,Sarawak
+17884,24,True,True,Sarawak
+17892,24,True,True,Kelantan
+17893,24,True,True,Kelantan
+17895,24,True,True,Sabah
+17896,24,True,True,Sabah
+17897,24,True,True,Sabah
+17898,24,True,True,Sabah
+17899,24,True,True,Sabah
+17901,24,True,True,Sabah
+17906,24,True,True,Selangor
+17908,24,True,True,W.P. Putrajaya
+17909,24,True,True,W.P. Putrajaya
+17928,24,True,True,Kelantan
+17931,24,True,True,Sabah
+17938,24,True,True,Pulau Pinang
+17939,24,True,True,Kedah
+17940,24,True,True,W.P. Kuala Lumpur
+17942,24,True,True,Pulau Pinang
+17943,24,True,True,Perak
+17944,24,True,True,Johor
+17945,24,True,True,Johor
+17958,24,True,True,Melaka
+17959,24,True,True,W.P. Putrajaya
+17968,24,True,True,Terengganu
+17975,24,True,True,Sabah
+17976,24,True,True,Terengganu
+17977,14,False,False,Kelantan
+17980,24,True,True,Terengganu
+17982,24,True,True,Terengganu
+17983,24,True,True,Terengganu
+17985,7,False,False,W.P. Putrajaya
+17987,24,True,True,Sarawak
+17990,24,True,True,Pahang
+18005,24,True,True,Sabah
+18010,24,True,True,Pulau Pinang
+18011,24,True,True,Sabah
+18016,24,True,True,Terengganu
+18017,24,True,True,Terengganu
+18018,24,True,True,Terengganu
+18019,24,True,True,Terengganu
+18021,24,True,True,Terengganu
+18022,24,True,True,Terengganu
+18025,24,True,True,W.P. Putrajaya
+18039,24,True,True,Pulau Pinang
+18041,24,True,True,Perlis
+18043,24,True,True,W.P. Kuala Lumpur
+18044,24,True,True,Perak
+18051,24,True,True,Kedah
+18056,24,True,True,Johor
+18060,1,False,False,W.P. Putrajaya
+18063,24,True,True,Johor
+18064,24,True,True,Melaka
+18068,24,True,True,Sarawak
+18073,24,True,True,Sarawak
+18074,24,True,True,Sarawak
+18075,24,True,True,Sarawak
+18076,24,True,True,Sarawak
+18078,24,True,True,Sarawak
+18079,24,True,True,Sarawak
+18087,24,True,True,Johor
+18088,24,True,True,Johor
+18089,24,True,True,Sarawak
+18094,24,True,True,Perak
+18095,24,True,True,Perak
+18098,24,True,True,W.P. Kuala Lumpur
+18099,24,True,True,Perak
+18100,24,True,True,Perak
+18102,24,True,True,Perak
+18104,24,True,True,Sarawak
+18105,24,True,True,Sabah
+18106,24,True,True,Terengganu
+18107,24,True,True,Sarawak
+18108,23,False,True,Sarawak
+18109,24,True,True,Sarawak
+18116,24,True,True,Selangor
+18117,23,False,True,Perak
+18118,24,True,True,Perak
+18119,24,True,True,Perak
+18120,24,True,True,Perak
+18121,24,True,True,Perak
+18122,24,True,True,Perak
+18123,24,True,True,Perak
+18124,17,False,False,Sabah
+18125,24,True,True,Sabah
+18126,24,True,True,Pulau Pinang
+18129,24,True,True,Sarawak
+18130,24,True,True,Pahang
+18132,24,True,True,Pahang
+18133,24,True,True,Johor
+18134,24,True,True,Johor
+18135,24,True,True,Sarawak
+18141,24,True,True,Johor
+18143,3,False,False,Selangor
+18144,24,True,True,Johor
+18147,17,False,False,W.P. Kuala Lumpur
+18148,24,True,True,Perlis
+18149,8,False,False,Perak
+18151,24,True,True,Johor
+18152,24,True,True,Johor
+18154,24,True,True,Johor
+18160,24,True,True,Terengganu
+18161,22,False,True,W.P. Kuala Lumpur
+18162,24,True,True,W.P. Labuan
+18163,13,False,False,W.P. Kuala Lumpur
+18164,24,True,True,Perak
+18165,24,True,True,Sabah
+18166,24,True,True,Sabah
+18170,24,True,True,Sabah
+18171,14,False,False,Terengganu
+18172,24,True,True,Pulau Pinang
+18177,24,True,True,Kelantan
+18184,24,True,True,Selangor
+18185,24,True,True,Selangor
+18186,8,False,False,Perak
+18189,24,True,True,Pahang
+18190,24,True,True,Pahang
+18192,23,False,True,Selangor
+18193,24,True,True,Selangor
+18196,9,False,False,Pulau Pinang
+18197,24,True,True,Sarawak
+18198,24,True,True,Terengganu
+18199,24,True,True,Sarawak
+18200,18,False,True,Kedah
+18201,24,True,True,Negeri Sembilan
+18203,24,True,True,W.P. Kuala Lumpur
+18204,24,True,True,W.P. Kuala Lumpur
+18208,24,True,True,Selangor
+18209,24,True,True,Sarawak
+18212,24,True,True,W.P. Kuala Lumpur
+18242,24,True,True,Perlis
+18245,24,True,True,Kedah
+18253,24,True,True,W.P. Kuala Lumpur
+18316,24,True,True,W.P. Kuala Lumpur
+18319,24,True,True,Selangor
+18325,24,True,True,Sarawak
+18326,24,True,True,Sarawak
+18327,24,True,True,Sabah
+18328,24,True,True,Selangor
+18337,24,True,True,Selangor
+18340,24,True,True,Sabah
+18341,16,False,False,Pahang
+18343,24,True,True,Kelantan
+18344,24,True,True,Sarawak
+18345,24,True,True,Sarawak
+18346,24,True,True,Sarawak
+18347,24,True,True,Selangor
+18348,24,True,True,Pulau Pinang
+18349,24,True,True,Pulau Pinang
+18350,24,True,True,Selangor
+18351,24,True,True,Sabah
+18352,24,True,True,W.P. Kuala Lumpur
+18353,24,True,True,W.P. Kuala Lumpur
+18358,24,True,True,Selangor
+18400,24,True,True,Melaka
+18402,24,True,True,Perlis
+18409,24,True,True,Melaka
+18410,24,True,True,Melaka
+18413,24,True,True,Sabah
+18457,24,True,True,Sabah
+18460,24,True,True,Sarawak
+18462,24,True,True,Sabah
+18464,24,True,True,Sabah
+18465,24,True,True,Sabah
+18466,23,False,True,Sabah
+18467,24,True,True,Sabah
+18470,24,True,True,Selangor
+18471,24,True,True,Selangor
+18472,24,True,True,Selangor
+18473,24,True,True,Selangor
+18474,24,True,True,Perak
+18475,24,True,True,Perak
+18476,24,True,True,Perak
+18477,24,True,True,Terengganu
+18478,24,True,True,Johor
+18480,24,True,True,Selangor
+18481,24,True,True,Sabah
+18486,24,True,True,Selangor
+18487,24,True,True,Selangor
+18488,24,True,True,Selangor
+18489,24,True,True,Selangor
+18491,24,True,True,Johor
+18492,24,True,True,Johor
+18501,24,True,True,Sarawak
+18502,24,True,True,Sarawak
+18503,23,False,True,Sarawak
+18505,7,False,False,W.P. Kuala Lumpur
+18539,24,True,True,Perak
+18540,8,False,False,Perak
+18541,24,True,True,Kelantan
+18542,24,True,True,Kelantan
+18550,24,True,True,Kelantan
+18552,24,True,True,Kelantan
+18553,24,True,True,Kelantan
+18556,24,True,True,Kelantan
+18557,24,True,True,Kelantan
+18558,10,False,False,Kelantan
+18559,24,True,True,Kelantan
+18561,24,True,True,Sarawak
+18562,24,True,True,Sarawak
+18563,24,True,True,Sarawak
+18568,24,True,True,Terengganu
+18575,24,True,True,Johor
+18576,24,True,True,W.P. Putrajaya
+18578,24,True,True,Pahang
+18605,24,True,True,W.P. Kuala Lumpur
+18613,24,True,True,Selangor
+18660,24,True,True,W.P. Kuala Lumpur
+18661,24,True,True,W.P. Kuala Lumpur
+18662,24,True,True,W.P. Kuala Lumpur
+18666,24,True,True,Terengganu
+18667,10,False,False,Pulau Pinang
+18668,24,True,True,Johor
+18670,24,True,True,Kelantan
+18673,24,True,True,Perak
+18691,24,True,True,Johor
+18695,24,True,True,Kedah
+18697,24,True,True,Kedah
+18699,8,False,False,Kedah
+18700,24,True,True,Perak
+18704,13,False,False,Sabah
+18705,24,True,True,Sabah
+18706,23,False,True,Negeri Sembilan
+18707,24,True,True,Negeri Sembilan
+18708,24,True,True,Terengganu
+18709,11,False,False,Johor
+18712,24,True,True,W.P. Kuala Lumpur
+18715,24,True,True,W.P. Kuala Lumpur
+18716,24,True,True,W.P. Kuala Lumpur
+19117,24,True,True,Sabah
+20689,24,True,True,Johor
+20690,24,True,True,W.P. Kuala Lumpur
+20691,24,True,True,Sabah
+20692,24,True,True,Negeri Sembilan
+20694,24,True,True,Sabah
+20695,24,True,True,Sabah
+20696,17,False,False,Johor
+20702,8,False,False,Perak
+20703,24,True,True,Perak
+20704,24,True,True,Perak
+20705,24,True,True,Perak
+20706,24,True,True,Perak
+20707,24,True,True,Perak
+20708,24,True,True,Perak
+20712,21,False,True,Sabah
+20713,24,True,True,Sabah
+20714,24,True,True,Sabah
+20715,15,False,False,Sabah
+20717,24,True,True,Terengganu
+20718,24,True,True,Terengganu
+20722,24,True,True,Selangor
+20723,24,True,True,Selangor
+20724,24,True,True,Selangor
+20726,2,False,False,Selangor
+20727,2,False,False,Selangor
+20728,24,True,True,Selangor
+20730,24,True,True,Sarawak
+20731,24,True,True,Kelantan
+20732,24,True,True,Sarawak
+20733,24,True,True,Sarawak
+20735,24,True,True,Pahang
+20736,24,True,True,Pahang
+20737,24,True,True,Pahang
+20738,24,True,True,Pahang
+20739,24,True,True,Pahang
+20740,24,True,True,Pahang
+20741,24,True,True,Pahang
+20742,24,True,True,Pahang
+20743,24,True,True,Pahang
+20744,8,False,False,Pahang
+20745,24,True,True,Pahang
+20747,24,True,True,Pahang
+20748,24,True,True,Pahang
+20749,24,True,True,Pahang
+20750,24,True,True,Pahang
+20751,24,True,True,Pahang
+20752,8,False,False,Pahang
+20754,24,True,True,Pahang
+20755,24,True,True,Pahang
+20757,24,True,True,Pahang
+20758,24,True,True,Pahang
+20759,24,True,True,Pahang
+20760,24,True,True,Johor
+20761,9,False,False,Johor
+20762,24,True,True,Johor
+20763,24,True,True,Johor
+20764,24,True,True,Johor
+20765,24,True,True,Johor
+20766,24,True,True,Johor
+20767,24,True,True,Pahang
+20768,24,True,True,Johor
+20769,24,True,True,Johor
+20770,24,True,True,Johor
+20771,24,True,True,Johor
+20772,24,True,True,Johor
+20773,24,True,True,Johor
+20774,24,True,True,Johor
+20775,24,True,True,Terengganu
+20776,24,True,True,Johor
+20777,24,True,True,Johor
+20778,24,True,True,Johor
+20779,24,True,True,Johor
+20780,24,True,True,Johor
+20781,24,True,True,Johor
+20782,24,True,True,Melaka
+20783,4,False,False,Melaka
+20784,24,True,True,Melaka
+20785,23,False,True,W.P. Putrajaya
+20786,24,True,True,Johor
+20788,24,True,True,Johor
+20789,24,True,True,Johor
+20790,24,True,True,Johor
+20791,24,True,True,Johor
+20792,24,True,True,Johor
+20793,24,True,True,Johor
+20794,24,True,True,Johor
+20796,24,True,True,Selangor
+20797,24,True,True,Selangor
+20798,24,True,True,Selangor
+20799,23,False,True,Selangor
+20801,24,True,True,Pahang
+20802,24,True,True,Pahang
+20803,24,True,True,Pahang
+20804,24,True,True,Pahang
+20805,24,True,True,Pahang
+20806,24,True,True,Pahang
+20807,24,True,True,Selangor
+20808,24,True,True,Pahang
+20809,24,True,True,Pahang
+20810,17,False,False,Pulau Pinang
+20811,24,True,True,Pulau Pinang
+20812,24,True,True,Pulau Pinang
+20814,24,True,True,Perlis
+20815,23,False,True,Perlis
+20816,24,True,True,Perlis
+20817,24,True,True,Perlis
+20818,24,True,True,Perlis
+20819,24,True,True,Perak
+20820,24,True,True,Perak
+20821,24,True,True,Perak
+20822,24,True,True,Perak
+20823,24,True,True,Kedah
+20824,9,False,False,Perak
+20825,4,False,False,Kelantan
+20826,24,True,True,Kelantan
+20827,10,False,False,Kelantan
+20828,24,True,True,Terengganu
+20830,24,True,True,Terengganu
+20831,24,True,True,Terengganu
+20832,24,True,True,Terengganu
+20833,24,True,True,Terengganu
+20835,24,True,True,Perak
+20836,24,True,True,Kedah
+20837,6,False,False,Terengganu
+20838,24,True,True,Terengganu
+20839,24,True,True,Terengganu
+20840,24,True,True,Terengganu
+20841,24,True,True,Terengganu
+20842,24,True,True,Terengganu
+20843,24,True,True,Terengganu
+20844,24,True,True,Terengganu
+20845,24,True,True,Terengganu
+20846,8,False,False,Terengganu
+20847,24,True,True,Terengganu
+20848,24,True,True,Terengganu
+20849,24,True,True,Terengganu
+20850,24,True,True,Terengganu
+20851,10,False,False,W.P. Kuala Lumpur
+20852,24,True,True,Sabah
+20853,24,True,True,Terengganu
+20854,24,True,True,Terengganu
+20855,14,False,False,Sarawak
+20856,24,True,True,Sarawak
+20857,24,True,True,Kelantan
+20858,20,False,True,Kelantan
+20859,24,True,True,Perak
+20860,24,True,True,Johor
+20861,24,True,True,Selangor
+20862,13,False,False,W.P. Putrajaya
+20863,24,True,True,W.P. Putrajaya
+20864,24,True,True,Sarawak
+20865,24,True,True,Sarawak
+20866,24,True,True,Sarawak
+20867,24,True,True,Sarawak
+20868,1,False,False,Terengganu
+20869,24,True,True,Pulau Pinang
+20870,24,True,True,Kelantan
+20871,24,True,True,Sarawak
+20872,24,True,True,Sarawak
+20873,24,True,True,Sarawak
+20874,24,True,True,Sarawak
+20875,24,True,True,Terengganu
+20876,24,True,True,Terengganu
+20877,24,True,True,W.P. Kuala Lumpur
+20882,24,True,True,Johor
+20883,24,True,True,Selangor
+20884,24,True,True,Sarawak
+20886,24,True,True,Johor
+20887,24,True,True,Pahang
+20888,24,True,True,Pahang
+20889,24,True,True,Kelantan
+20890,24,True,True,Perlis
+20891,24,True,True,Perlis
+20892,24,True,True,Perlis
+20893,24,True,True,Selangor
+20895,23,False,True,Terengganu
+20896,23,False,True,Terengganu
+20898,23,False,True,Kelantan
+20899,22,False,True,W.P. Kuala Lumpur
+20900,7,False,False,Pahang
+20901,21,False,True,Negeri Sembilan
+20902,19,False,True,Selangor
+20903,19,False,True,Selangor
+20904,18,False,True,Sabah
+20905,18,False,True,Sabah
+20906,18,False,True,Sabah
+20907,17,False,False,Johor
+20908,17,False,False,Johor
+20909,4,False,False,Johor
+20910,17,False,False,Johor
+20911,17,False,False,Johor
+20912,17,False,False,Johor
+20913,17,False,False,Johor
+20914,17,False,False,Johor
+20915,17,False,False,Johor
+20916,17,False,False,Johor
+20917,4,False,False,Johor
+20918,17,False,False,Johor
+20919,17,False,False,Johor
+20920,17,False,False,Johor
+20921,17,False,False,Johor
+20922,17,False,False,Sarawak
+20923,17,False,False,Johor
+20924,7,False,False,Johor
+20925,17,False,False,Johor
+20926,17,False,False,Johor
+20928,17,False,False,Johor
+20929,17,False,False,Johor
+20930,17,False,False,Johor
+20931,17,False,False,Johor
+20932,17,False,False,Johor
+20933,17,False,False,Johor
+20934,17,False,False,Johor
+20935,17,False,False,Johor
+20936,17,False,False,Johor
+20937,17,False,False,Johor
+20938,17,False,False,Johor
+20939,17,False,False,Johor
+20940,17,False,False,Johor
+20941,17,False,False,Johor
+20942,17,False,False,Johor
+20943,17,False,False,Johor
+20944,17,False,False,Johor
+20945,13,False,False,Johor
+20946,17,False,False,Johor
+20947,17,False,False,Johor
+20948,17,False,False,W.P. Putrajaya
+20949,17,False,False,W.P. Putrajaya
+20950,17,False,False,W.P. Putrajaya
+20951,17,False,False,W.P. Kuala Lumpur
+20952,17,False,False,W.P. Kuala Lumpur
+20953,17,False,False,Pahang
+20954,17,False,False,Pahang
+20955,17,False,False,Pahang
+20956,17,False,False,Pahang
+20957,17,False,False,Perak
+20958,17,False,False,Perak
+20959,17,False,False,Perak
+20960,17,False,False,Perak
+20961,17,False,False,Perak
+20962,17,False,False,Perak
+20963,16,False,False,Perak
+20964,16,False,False,Perak
+20965,16,False,False,Perak
+20966,17,False,False,Perak
+20967,17,False,False,Perak
+20968,17,False,False,Perak
+20969,17,False,False,Perak
+20970,17,False,False,Perak
+20971,17,False,False,Perak
+20972,17,False,False,Perak
+20973,17,False,False,Perak
+20974,17,False,False,Perak
+20975,17,False,False,Perak
+20976,17,False,False,Perak
+20977,17,False,False,Perak
+20978,17,False,False,Perak
+20979,17,False,False,Perak
+20980,17,False,False,Perak
+20981,17,False,False,Perak
+20982,17,False,False,Perak
+20983,6,False,False,Perak
+20984,17,False,False,Perak
+20985,17,False,False,Perak
+20986,17,False,False,Perak
+20987,17,False,False,Perak
+20988,17,False,False,Perak
+20989,17,False,False,Perak
+20990,17,False,False,Perak
+20991,17,False,False,Perak
+20992,17,False,False,Terengganu
+20993,16,False,False,Pahang
+20994,16,False,False,Pahang
+20995,16,False,False,Pahang
+20996,16,False,False,Pahang
+20997,16,False,False,Pahang
+20998,16,False,False,Pahang
+20999,16,False,False,Pahang
+21000,16,False,False,Pahang
+21001,16,False,False,Pahang
+21002,16,False,False,Pahang
+21003,16,False,False,Pahang
+21004,16,False,False,Pahang
+21005,16,False,False,Pahang
+21006,16,False,False,Pahang
+21007,16,False,False,Pahang
+21008,16,False,False,Pahang
+21009,16,False,False,Pahang
+21010,16,False,False,Pahang
+21011,16,False,False,Pahang
+21012,16,False,False,Pahang
+21014,16,False,False,Pahang
+21015,16,False,False,Pahang
+21016,16,False,False,Pahang
+21017,16,False,False,Pahang
+21018,16,False,False,Pahang
+21019,16,False,False,Pahang
+21020,16,False,False,Pahang
+21021,16,False,False,Pahang
+21022,5,False,False,Pahang
+21023,16,False,False,Pahang
+21024,16,False,False,Pahang
+21025,16,False,False,Pahang
+21026,16,False,False,Pahang
+21027,16,False,False,Pahang
+21028,16,False,False,Pahang
+21029,10,False,False,Pahang
+21030,16,False,False,Pahang
+21031,16,False,False,Pahang
+21032,16,False,False,Pahang
+21033,16,False,False,Pahang
+21034,15,False,False,Perak
+21035,13,False,False,Johor
+21036,16,False,False,Johor
+21037,16,False,False,Johor
+21038,16,False,False,Pulau Pinang
+21039,16,False,False,Pulau Pinang
+21040,16,False,False,Pulau Pinang
+21041,15,False,False,Pahang
+21042,15,False,False,Pahang
+21043,15,False,False,Pahang
+21044,15,False,False,Pahang
+21045,15,False,False,Pahang
+21046,15,False,False,Pahang
+21047,2,False,False,Pahang
+21048,15,False,False,Pahang
+21049,15,False,False,Pahang
+21050,15,False,False,Pahang
+21051,15,False,False,Pahang
+21052,15,False,False,Pahang
+21053,15,False,False,Pahang
+21054,7,False,False,Pahang
+21055,15,False,False,Pahang
+21056,6,False,False,Pahang
+21057,15,False,False,Pahang
+21058,15,False,False,Pahang
+21065,14,False,False,Sarawak
+21066,14,False,False,Sarawak
+21067,14,False,False,Sarawak
+21068,14,False,False,Sarawak
+21070,14,False,False,Sarawak
+21071,14,False,False,W.P. Kuala Lumpur
+21072,14,False,False,Pulau Pinang
+21073,14,False,False,Pulau Pinang
+21075,14,False,False,Pahang
+21076,14,False,False,Kelantan
+21077,14,False,False,Pulau Pinang
+21078,14,False,False,W.P. Kuala Lumpur
+21079,14,False,False,W.P. Kuala Lumpur
+21080,14,False,False,W.P. Kuala Lumpur
+21081,14,False,False,W.P. Kuala Lumpur
+21082,14,False,False,W.P. Kuala Lumpur
+21083,14,False,False,W.P. Kuala Lumpur
+21084,14,False,False,W.P. Kuala Lumpur
+21085,14,False,False,W.P. Kuala Lumpur
+21086,14,False,False,W.P. Kuala Lumpur
+21087,14,False,False,W.P. Kuala Lumpur
+21088,2,False,False,Johor
+21089,14,False,False,Johor
+21090,2,False,False,Johor
+21091,14,False,False,Johor
+21092,14,False,False,Johor
+21093,14,False,False,Johor
+21094,14,False,False,Johor
+21095,13,False,False,Kelantan
+21096,13,False,False,Kelantan
+21097,13,False,False,Kedah
+21098,4,False,False,Kedah
+21099,13,False,False,Kedah
+21100,13,False,False,Kedah
+21101,9,False,False,Kedah
+21102,13,False,False,Kedah
+21103,13,False,False,Kedah
+21104,13,False,False,Kedah
+21105,13,False,False,Kedah
+21106,13,False,False,Kedah
+21107,13,False,False,Kedah
+21108,13,False,False,Kedah
+21109,13,False,False,Kedah
+21110,13,False,False,Kedah
+21111,13,False,False,Kedah
+21112,13,False,False,Kedah
+21113,13,False,False,Johor
+21114,13,False,False,Johor
+21115,13,False,False,Johor
+21116,12,False,False,W.P. Kuala Lumpur
+21117,12,False,False,W.P. Kuala Lumpur
+21118,12,False,False,Kelantan
+21119,12,False,False,Kelantan
+21120,11,False,False,Perak
+21121,12,False,False,Sabah
+21122,12,False,False,Perak
+21124,2,False,False,Negeri Sembilan
+21167,11,False,False,W.P. Putrajaya
+21168,11,False,False,Pahang
+21169,11,False,False,Pulau Pinang
+21170,11,False,False,Pulau Pinang
+21171,11,False,False,Pulau Pinang
+21172,11,False,False,Terengganu
+21173,11,False,False,Terengganu
+21174,10,False,False,Selangor
+21175,10,False,False,Terengganu
+21176,10,False,False,Johor
+21177,9,False,False,Pahang
+21178,9,False,False,Pahang
+21179,9,False,False,Pahang
+21180,9,False,False,Pahang
+21181,9,False,False,Sabah
+21182,9,False,False,Johor
+21183,8,False,False,Sarawak
+21184,8,False,False,Sarawak
+21186,8,False,False,Pahang
+21187,8,False,False,Pahang
+21188,8,False,False,Pahang
+21189,8,False,False,Kelantan
+21190,8,False,False,Sarawak
+21191,8,False,False,Sarawak
+21192,8,False,False,Sarawak
+21193,8,False,False,Sarawak
+21194,8,False,False,Sarawak
+21195,8,False,False,Sarawak
+21196,8,False,False,Sarawak
+21197,8,False,False,Sarawak
+21198,7,False,False,Sarawak
+21199,8,False,False,Sarawak
+21200,8,False,False,Sarawak
+21201,8,False,False,Sarawak
+21202,8,False,False,Sarawak
+21203,8,False,False,Sarawak
+21204,7,False,False,Kelantan
+21205,7,False,False,Kelantan
+21206,7,False,False,Kelantan
+21207,5,False,False,W.P. Putrajaya
+21208,7,False,False,Johor
+21209,7,False,False,Kelantan
+21210,6,False,False,Selangor
+21211,6,False,False,Pahang
+21212,6,False,False,Pulau Pinang
+21213,5,False,False,Sarawak
+21214,5,False,False,Sarawak
+21215,2,False,False,Sabah
+21216,4,False,False,Negeri Sembilan
+21217,4,False,False,Negeri Sembilan
+21218,4,False,False,Kedah
+21219,4,False,False,Kelantan
+21220,4,False,False,Kelantan
+21221,4,False,False,Kelantan
+21222,4,False,False,Kelantan
+21223,4,False,False,Kelantan
+21224,4,False,False,Kelantan
+21225,4,False,False,Sabah
+21226,4,False,False,Sabah
+21227,4,False,False,Sabah
+21228,4,False,False,Sabah
+21229,4,False,False,Sabah
+21230,4,False,False,Sabah
+21231,4,False,False,Sabah
+21232,4,False,False,Sabah
+21233,4,False,False,Sabah
+21234,4,False,False,Johor
+21235,4,False,False,W.P. Kuala Lumpur
+21236,4,False,False,Sabah
+21237,2,False,False,W.P. Putrajaya
+21238,2,False,False,W.P. Kuala Lumpur
+21239,2,False,False,W.P. Kuala Lumpur
+21240,2,False,False,Johor
+21241,2,False,False,Sabah
+21242,1,False,False,W.P. Putrajaya
+21243,2,False,False,Sabah
+21244,2,False,False,Sabah
+21245,2,False,False,Selangor
+21246,2,False,False,Sabah
+21247,2,False,False,Sabah
+21248,2,False,False,Sarawak
+21249,1,False,False,Sarawak
+21250,1,False,False,Kelantan
+21251,1,False,False,Kelantan
+21252,1,False,False,Kelantan
+21253,1,False,False,Kelantan
+21254,1,False,False,Melaka
+21255,1,False,False,Melaka
+21256,1,False,False,Melaka
+21257,1,False,False,Melaka
+21258,1,False,False,Sarawak
+21259,1,False,False,Sarawak
+21260,1,False,False,Sarawak
+21263,1,False,False,Sarawak
+21264,1,False,False,Selangor
+21265,1,False,False,Sabah
