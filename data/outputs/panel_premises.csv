@@ -230,7 +230,7 @@ premise_code,months_present,balanced,near_balanced,state
 2286,24,True,True,Kelantan
 2292,24,True,True,Pulau Pinang
 2333,24,True,True,Kelantan
-2364,17,False,False,Kelantan
+2364,17,False,True,Kelantan
 2373,12,False,False,Kelantan
 2450,24,True,True,Sabah
 2471,24,True,True,Johor
@@ -291,7 +291,7 @@ premise_code,months_present,balanced,near_balanced,state
 3002,24,True,True,Pahang
 3003,24,True,True,W.P. Kuala Lumpur
 3017,24,True,True,Kedah
-3019,16,False,False,Sabah
+3019,16,False,True,Sabah
 3021,24,True,True,Kedah
 3023,24,True,True,W.P. Kuala Lumpur
 3024,24,True,True,Johor
@@ -332,7 +332,7 @@ premise_code,months_present,balanced,near_balanced,state
 3346,24,True,True,Perak
 3359,24,True,True,Johor
 3366,24,True,True,W.P. Kuala Lumpur
-3381,17,False,False,Negeri Sembilan
+3381,17,False,True,Negeri Sembilan
 3383,24,True,True,Perak
 3399,24,True,True,Selangor
 3424,24,True,True,Negeri Sembilan
@@ -356,7 +356,7 @@ premise_code,months_present,balanced,near_balanced,state
 3727,24,True,True,W.P. Kuala Lumpur
 3739,24,True,True,Sabah
 3770,24,True,True,Terengganu
-3786,16,False,False,Pahang
+3786,16,False,True,Pahang
 3805,24,True,True,Terengganu
 3837,24,True,True,Sarawak
 3838,24,True,True,Sarawak
@@ -423,7 +423,7 @@ premise_code,months_present,balanced,near_balanced,state
 4582,24,True,True,Pahang
 4591,24,True,True,Sarawak
 4593,24,True,True,Pulau Pinang
-4619,15,False,False,Pahang
+4619,15,False,True,Pahang
 4633,24,True,True,Pulau Pinang
 4637,24,True,True,Kedah
 4647,24,True,True,Kedah
@@ -488,7 +488,7 @@ premise_code,months_present,balanced,near_balanced,state
 5488,24,True,True,Terengganu
 5516,24,True,True,Sarawak
 5532,24,True,True,Selangor
-5678,15,False,False,Sarawak
+5678,15,False,True,Sarawak
 5816,24,True,True,Kelantan
 5823,24,True,True,Selangor
 5827,24,True,True,Selangor
@@ -512,7 +512,7 @@ premise_code,months_present,balanced,near_balanced,state
 6206,24,True,True,Sarawak
 6342,24,True,True,Perak
 6437,24,True,True,Sarawak
-6504,16,False,False,Pahang
+6504,16,False,True,Pahang
 6515,24,True,True,Sarawak
 6525,24,True,True,Selangor
 6609,24,True,True,Pulau Pinang
@@ -562,7 +562,7 @@ premise_code,months_present,balanced,near_balanced,state
 9051,24,True,True,Perak
 9099,11,False,False,Johor
 9100,24,True,True,Johor
-9110,16,False,False,Johor
+9110,16,False,True,Johor
 9116,7,False,False,Johor
 9118,24,True,True,Johor
 9214,24,True,True,Selangor
@@ -575,7 +575,7 @@ premise_code,months_present,balanced,near_balanced,state
 9488,24,True,True,Pulau Pinang
 9545,24,True,True,Johor
 9548,24,True,True,Selangor
-9604,16,False,False,Pahang
+9604,16,False,True,Pahang
 9787,24,True,True,Perak
 9827,24,True,True,Kelantan
 9871,24,True,True,Pulau Pinang
@@ -698,7 +698,7 @@ premise_code,months_present,balanced,near_balanced,state
 12024,24,True,True,Pulau Pinang
 12025,24,True,True,Pulau Pinang
 12028,24,True,True,Pulau Pinang
-12077,17,False,False,Sarawak
+12077,17,False,True,Sarawak
 12165,24,True,True,W.P. Kuala Lumpur
 12307,14,False,False,Pulau Pinang
 12352,24,True,True,Perak
@@ -775,7 +775,7 @@ premise_code,months_present,balanced,near_balanced,state
 15092,24,True,True,Kedah
 15112,24,True,True,Terengganu
 15118,24,True,True,Pahang
-15119,15,False,False,Pahang
+15119,15,False,True,Pahang
 15123,24,True,True,Pulau Pinang
 15192,24,True,True,Kelantan
 15201,24,True,True,Kelantan
@@ -783,7 +783,7 @@ premise_code,months_present,balanced,near_balanced,state
 15376,24,True,True,Terengganu
 15382,24,True,True,Negeri Sembilan
 15389,24,True,True,W.P. Kuala Lumpur
-15411,17,False,False,Perak
+15411,17,False,True,Perak
 15427,24,True,True,Kedah
 15458,24,True,True,W.P. Putrajaya
 15476,24,True,True,Pahang
@@ -952,7 +952,7 @@ premise_code,months_present,balanced,near_balanced,state
 17217,24,True,True,Kelantan
 17228,24,True,True,Kedah
 17236,24,True,True,Sarawak
-17262,17,False,False,Sabah
+17262,17,False,True,Sabah
 17263,24,True,True,Sabah
 17275,24,True,True,Pulau Pinang
 17280,24,True,True,Sabah
@@ -1007,10 +1007,10 @@ premise_code,months_present,balanced,near_balanced,state
 17572,24,True,True,Pulau Pinang
 17590,24,True,True,W.P. Kuala Lumpur
 17592,24,True,True,W.P. Kuala Lumpur
-17599,17,False,False,Negeri Sembilan
+17599,17,False,True,Negeri Sembilan
 17609,24,True,True,Selangor
 17624,24,True,True,W.P. Kuala Lumpur
-17632,17,False,False,W.P. Putrajaya
+17632,17,False,True,W.P. Putrajaya
 17633,24,True,True,Sabah
 17634,24,True,True,Sabah
 17635,24,True,True,Sabah
@@ -1039,7 +1039,7 @@ premise_code,months_present,balanced,near_balanced,state
 17712,24,True,True,W.P. Kuala Lumpur
 17713,24,True,True,W.P. Kuala Lumpur
 17718,2,False,False,W.P. Kuala Lumpur
-17719,15,False,False,W.P. Kuala Lumpur
+17719,15,False,True,W.P. Kuala Lumpur
 17720,24,True,True,W.P. Kuala Lumpur
 17723,24,True,True,W.P. Kuala Lumpur
 17724,24,True,True,W.P. Kuala Lumpur
@@ -1185,7 +1185,7 @@ premise_code,months_present,balanced,near_balanced,state
 18121,24,True,True,Perak
 18122,24,True,True,Perak
 18123,24,True,True,Perak
-18124,17,False,False,Sabah
+18124,17,False,True,Sabah
 18125,24,True,True,Sabah
 18126,24,True,True,Pulau Pinang
 18129,24,True,True,Sarawak
@@ -1197,7 +1197,7 @@ premise_code,months_present,balanced,near_balanced,state
 18141,24,True,True,Johor
 18143,3,False,False,Selangor
 18144,24,True,True,Johor
-18147,17,False,False,W.P. Kuala Lumpur
+18147,17,False,True,W.P. Kuala Lumpur
 18148,24,True,True,Perlis
 18149,8,False,False,Perak
 18151,24,True,True,Johor
@@ -1243,7 +1243,7 @@ premise_code,months_present,balanced,near_balanced,state
 18328,24,True,True,Selangor
 18337,24,True,True,Selangor
 18340,24,True,True,Sabah
-18341,16,False,False,Pahang
+18341,16,False,True,Pahang
 18343,24,True,True,Kelantan
 18344,24,True,True,Sarawak
 18345,24,True,True,Sarawak
@@ -1338,7 +1338,7 @@ premise_code,months_present,balanced,near_balanced,state
 20692,24,True,True,Negeri Sembilan
 20694,24,True,True,Sabah
 20695,24,True,True,Sabah
-20696,17,False,False,Johor
+20696,17,False,True,Johor
 20702,8,False,False,Perak
 20703,24,True,True,Perak
 20704,24,True,True,Perak
@@ -1349,7 +1349,7 @@ premise_code,months_present,balanced,near_balanced,state
 20712,21,False,True,Sabah
 20713,24,True,True,Sabah
 20714,24,True,True,Sabah
-20715,15,False,False,Sabah
+20715,15,False,True,Sabah
 20717,24,True,True,Terengganu
 20718,24,True,True,Terengganu
 20722,24,True,True,Selangor
@@ -1431,7 +1431,7 @@ premise_code,months_present,balanced,near_balanced,state
 20807,24,True,True,Selangor
 20808,24,True,True,Pahang
 20809,24,True,True,Pahang
-20810,17,False,False,Pulau Pinang
+20810,17,False,True,Pulau Pinang
 20811,24,True,True,Pulau Pinang
 20812,24,True,True,Pulau Pinang
 20814,24,True,True,Perlis
@@ -1518,156 +1518,156 @@ premise_code,months_present,balanced,near_balanced,state
 20904,18,False,True,Sabah
 20905,18,False,True,Sabah
 20906,18,False,True,Sabah
-20907,17,False,False,Johor
-20908,17,False,False,Johor
+20907,17,False,True,Johor
+20908,17,False,True,Johor
 20909,4,False,False,Johor
-20910,17,False,False,Johor
-20911,17,False,False,Johor
-20912,17,False,False,Johor
-20913,17,False,False,Johor
-20914,17,False,False,Johor
-20915,17,False,False,Johor
-20916,17,False,False,Johor
+20910,17,False,True,Johor
+20911,17,False,True,Johor
+20912,17,False,True,Johor
+20913,17,False,True,Johor
+20914,17,False,True,Johor
+20915,17,False,True,Johor
+20916,17,False,True,Johor
 20917,4,False,False,Johor
-20918,17,False,False,Johor
-20919,17,False,False,Johor
-20920,17,False,False,Johor
-20921,17,False,False,Johor
-20922,17,False,False,Sarawak
-20923,17,False,False,Johor
+20918,17,False,True,Johor
+20919,17,False,True,Johor
+20920,17,False,True,Johor
+20921,17,False,True,Johor
+20922,17,False,True,Sarawak
+20923,17,False,True,Johor
 20924,7,False,False,Johor
-20925,17,False,False,Johor
-20926,17,False,False,Johor
-20928,17,False,False,Johor
-20929,17,False,False,Johor
-20930,17,False,False,Johor
-20931,17,False,False,Johor
-20932,17,False,False,Johor
-20933,17,False,False,Johor
-20934,17,False,False,Johor
-20935,17,False,False,Johor
-20936,17,False,False,Johor
-20937,17,False,False,Johor
-20938,17,False,False,Johor
-20939,17,False,False,Johor
-20940,17,False,False,Johor
-20941,17,False,False,Johor
-20942,17,False,False,Johor
-20943,17,False,False,Johor
-20944,17,False,False,Johor
+20925,17,False,True,Johor
+20926,17,False,True,Johor
+20928,17,False,True,Johor
+20929,17,False,True,Johor
+20930,17,False,True,Johor
+20931,17,False,True,Johor
+20932,17,False,True,Johor
+20933,17,False,True,Johor
+20934,17,False,True,Johor
+20935,17,False,True,Johor
+20936,17,False,True,Johor
+20937,17,False,True,Johor
+20938,17,False,True,Johor
+20939,17,False,True,Johor
+20940,17,False,True,Johor
+20941,17,False,True,Johor
+20942,17,False,True,Johor
+20943,17,False,True,Johor
+20944,17,False,True,Johor
 20945,13,False,False,Johor
-20946,17,False,False,Johor
-20947,17,False,False,Johor
-20948,17,False,False,W.P. Putrajaya
-20949,17,False,False,W.P. Putrajaya
-20950,17,False,False,W.P. Putrajaya
-20951,17,False,False,W.P. Kuala Lumpur
-20952,17,False,False,W.P. Kuala Lumpur
-20953,17,False,False,Pahang
-20954,17,False,False,Pahang
-20955,17,False,False,Pahang
-20956,17,False,False,Pahang
-20957,17,False,False,Perak
-20958,17,False,False,Perak
-20959,17,False,False,Perak
-20960,17,False,False,Perak
-20961,17,False,False,Perak
-20962,17,False,False,Perak
-20963,16,False,False,Perak
-20964,16,False,False,Perak
-20965,16,False,False,Perak
-20966,17,False,False,Perak
-20967,17,False,False,Perak
-20968,17,False,False,Perak
-20969,17,False,False,Perak
-20970,17,False,False,Perak
-20971,17,False,False,Perak
-20972,17,False,False,Perak
-20973,17,False,False,Perak
-20974,17,False,False,Perak
-20975,17,False,False,Perak
-20976,17,False,False,Perak
-20977,17,False,False,Perak
-20978,17,False,False,Perak
-20979,17,False,False,Perak
-20980,17,False,False,Perak
-20981,17,False,False,Perak
-20982,17,False,False,Perak
+20946,17,False,True,Johor
+20947,17,False,True,Johor
+20948,17,False,True,W.P. Putrajaya
+20949,17,False,True,W.P. Putrajaya
+20950,17,False,True,W.P. Putrajaya
+20951,17,False,True,W.P. Kuala Lumpur
+20952,17,False,True,W.P. Kuala Lumpur
+20953,17,False,True,Pahang
+20954,17,False,True,Pahang
+20955,17,False,True,Pahang
+20956,17,False,True,Pahang
+20957,17,False,True,Perak
+20958,17,False,True,Perak
+20959,17,False,True,Perak
+20960,17,False,True,Perak
+20961,17,False,True,Perak
+20962,17,False,True,Perak
+20963,16,False,True,Perak
+20964,16,False,True,Perak
+20965,16,False,True,Perak
+20966,17,False,True,Perak
+20967,17,False,True,Perak
+20968,17,False,True,Perak
+20969,17,False,True,Perak
+20970,17,False,True,Perak
+20971,17,False,True,Perak
+20972,17,False,True,Perak
+20973,17,False,True,Perak
+20974,17,False,True,Perak
+20975,17,False,True,Perak
+20976,17,False,True,Perak
+20977,17,False,True,Perak
+20978,17,False,True,Perak
+20979,17,False,True,Perak
+20980,17,False,True,Perak
+20981,17,False,True,Perak
+20982,17,False,True,Perak
 20983,6,False,False,Perak
-20984,17,False,False,Perak
-20985,17,False,False,Perak
-20986,17,False,False,Perak
-20987,17,False,False,Perak
-20988,17,False,False,Perak
-20989,17,False,False,Perak
-20990,17,False,False,Perak
-20991,17,False,False,Perak
-20992,17,False,False,Terengganu
-20993,16,False,False,Pahang
-20994,16,False,False,Pahang
-20995,16,False,False,Pahang
-20996,16,False,False,Pahang
-20997,16,False,False,Pahang
-20998,16,False,False,Pahang
-20999,16,False,False,Pahang
-21000,16,False,False,Pahang
-21001,16,False,False,Pahang
-21002,16,False,False,Pahang
-21003,16,False,False,Pahang
-21004,16,False,False,Pahang
-21005,16,False,False,Pahang
-21006,16,False,False,Pahang
-21007,16,False,False,Pahang
-21008,16,False,False,Pahang
-21009,16,False,False,Pahang
-21010,16,False,False,Pahang
-21011,16,False,False,Pahang
-21012,16,False,False,Pahang
-21014,16,False,False,Pahang
-21015,16,False,False,Pahang
-21016,16,False,False,Pahang
-21017,16,False,False,Pahang
-21018,16,False,False,Pahang
-21019,16,False,False,Pahang
-21020,16,False,False,Pahang
-21021,16,False,False,Pahang
+20984,17,False,True,Perak
+20985,17,False,True,Perak
+20986,17,False,True,Perak
+20987,17,False,True,Perak
+20988,17,False,True,Perak
+20989,17,False,True,Perak
+20990,17,False,True,Perak
+20991,17,False,True,Perak
+20992,17,False,True,Terengganu
+20993,16,False,True,Pahang
+20994,16,False,True,Pahang
+20995,16,False,True,Pahang
+20996,16,False,True,Pahang
+20997,16,False,True,Pahang
+20998,16,False,True,Pahang
+20999,16,False,True,Pahang
+21000,16,False,True,Pahang
+21001,16,False,True,Pahang
+21002,16,False,True,Pahang
+21003,16,False,True,Pahang
+21004,16,False,True,Pahang
+21005,16,False,True,Pahang
+21006,16,False,True,Pahang
+21007,16,False,True,Pahang
+21008,16,False,True,Pahang
+21009,16,False,True,Pahang
+21010,16,False,True,Pahang
+21011,16,False,True,Pahang
+21012,16,False,True,Pahang
+21014,16,False,True,Pahang
+21015,16,False,True,Pahang
+21016,16,False,True,Pahang
+21017,16,False,True,Pahang
+21018,16,False,True,Pahang
+21019,16,False,True,Pahang
+21020,16,False,True,Pahang
+21021,16,False,True,Pahang
 21022,5,False,False,Pahang
-21023,16,False,False,Pahang
-21024,16,False,False,Pahang
-21025,16,False,False,Pahang
-21026,16,False,False,Pahang
-21027,16,False,False,Pahang
-21028,16,False,False,Pahang
+21023,16,False,True,Pahang
+21024,16,False,True,Pahang
+21025,16,False,True,Pahang
+21026,16,False,True,Pahang
+21027,16,False,True,Pahang
+21028,16,False,True,Pahang
 21029,10,False,False,Pahang
-21030,16,False,False,Pahang
-21031,16,False,False,Pahang
-21032,16,False,False,Pahang
-21033,16,False,False,Pahang
-21034,15,False,False,Perak
+21030,16,False,True,Pahang
+21031,16,False,True,Pahang
+21032,16,False,True,Pahang
+21033,16,False,True,Pahang
+21034,15,False,True,Perak
 21035,13,False,False,Johor
-21036,16,False,False,Johor
-21037,16,False,False,Johor
-21038,16,False,False,Pulau Pinang
-21039,16,False,False,Pulau Pinang
-21040,16,False,False,Pulau Pinang
-21041,15,False,False,Pahang
-21042,15,False,False,Pahang
-21043,15,False,False,Pahang
-21044,15,False,False,Pahang
-21045,15,False,False,Pahang
-21046,15,False,False,Pahang
+21036,16,False,True,Johor
+21037,16,False,True,Johor
+21038,16,False,True,Pulau Pinang
+21039,16,False,True,Pulau Pinang
+21040,16,False,True,Pulau Pinang
+21041,15,False,True,Pahang
+21042,15,False,True,Pahang
+21043,15,False,True,Pahang
+21044,15,False,True,Pahang
+21045,15,False,True,Pahang
+21046,15,False,True,Pahang
 21047,2,False,False,Pahang
-21048,15,False,False,Pahang
-21049,15,False,False,Pahang
-21050,15,False,False,Pahang
-21051,15,False,False,Pahang
-21052,15,False,False,Pahang
-21053,15,False,False,Pahang
+21048,15,False,True,Pahang
+21049,15,False,True,Pahang
+21050,15,False,True,Pahang
+21051,15,False,True,Pahang
+21052,15,False,True,Pahang
+21053,15,False,True,Pahang
 21054,7,False,False,Pahang
-21055,15,False,False,Pahang
+21055,15,False,True,Pahang
 21056,6,False,False,Pahang
-21057,15,False,False,Pahang
-21058,15,False,False,Pahang
+21057,15,False,True,Pahang
+21058,15,False,True,Pahang
 21065,14,False,False,Sarawak
 21066,14,False,False,Sarawak
 21067,14,False,False,Sarawak

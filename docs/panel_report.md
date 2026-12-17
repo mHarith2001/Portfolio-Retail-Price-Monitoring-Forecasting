@@ -16,7 +16,7 @@ item under study. A shop that reports 40 items but not the 41st has not left the
 | Panel | Rule | Premises | Share of full sample | Used for |
 |---|---|---:|---:|---|
 | Full sample | Seen in any month of the window | 1,822 | 100.0% | Data-quality reporting only |
-| Near-balanced | Seen in at least 18 of the 24 months | 1,410 | 77.4% | Checking whether a result depends on the panel |
+| Near-balanced | Seen in at least 15 of the 24 months | 1,571 | 86.2% | Checking whether a result depends on the panel |
 | Balanced | Seen in all 24 months | 1,350 | 74.1% | Every price question: spread, state comparison, stability and forecast |
 
 The full sample counts premises after the load rules. Before them it has 1,824 premises.
@@ -32,7 +32,7 @@ the drops.
 | Panel | Premises excluded | Price records excluded | Item-premise pairs excluded |
 |---|---:|---:|---:|
 | Balanced | 25.9% | 9.4% | 21.0% |
-| Near-balanced | 22.6% | 7.3% | 18.3% |
+| Near-balanced | 13.8% | 3.8% | 10.9% |
 
 The three measures differ because every excluded premise was surveyed for only part of
 the window: they are a quarter of the premises but hold under a tenth of the price records. There is no
@@ -54,22 +54,22 @@ Labuan, so no state is dropped from the state comparison.
 
 | State | Full | Balanced | Near-balanced | Retained |
 |---|---:|---:|---:|---:|
-| W.P. Putrajaya | 30 | 15 | 17 | 50.0% |
+| W.P. Putrajaya | 30 | 15 | 21 | 50.0% |
 | W.P. Labuan | 15 | 15 | 15 | 100.0% |
 | Melaka | 32 | 27 | 27 | 84.4% |
-| Negeri Sembilan | 51 | 41 | 45 | 80.4% |
+| Negeri Sembilan | 51 | 41 | 47 | 80.4% |
 | Perlis | 46 | 45 | 46 | 97.8% |
-| Pahang | 163 | 81 | 81 | 49.7% |
+| Pahang | 163 | 81 | 144 | 49.7% |
 | Kedah | 119 | 87 | 88 | 73.1% |
 | Selangor | 105 | 88 | 93 | 83.8% |
-| Pulau Pinang | 116 | 93 | 95 | 80.2% |
-| Perak | 156 | 103 | 110 | 66.0% |
-| Terengganu | 123 | 110 | 114 | 89.4% |
-| W.P. Kuala Lumpur | 140 | 111 | 114 | 79.3% |
-| Sabah | 161 | 126 | 135 | 78.3% |
-| Kelantan | 169 | 128 | 140 | 75.7% |
-| Johor | 200 | 130 | 130 | 65.0% |
-| Sarawak | 196 | 150 | 160 | 76.5% |
+| Pulau Pinang | 116 | 93 | 99 | 80.2% |
+| Perak | 156 | 103 | 146 | 66.0% |
+| Terengganu | 123 | 110 | 115 | 89.4% |
+| W.P. Kuala Lumpur | 140 | 111 | 118 | 79.3% |
+| Sabah | 161 | 126 | 139 | 78.3% |
+| Kelantan | 169 | 128 | 141 | 75.7% |
+| Johor | 200 | 130 | 169 | 65.0% |
+| Sarawak | 196 | 150 | 163 | 76.5% |
 
 Two points for anyone reading the state comparison:
 
@@ -107,10 +107,17 @@ have the most gaps in the other months.
 ## How strong the near-balanced check is
 
 The near-balanced panel exists to test whether a result depends on the choice of panel.
-It can only do that if it differs enough from the balanced panel. Here the 1,350
-balanced premises make up 95.7% of the 1,410 near-balanced ones, just over the 95% line.
-**Where the two panels agree, that agreement is weak evidence, and the write-up will say
-so rather than treat the check as passed.**
+It can only do that if it differs enough from the balanced panel.
+
+The first rule was 18 or more months. At 18, the 1,350 balanced premises made up 95.7% of
+the 1,410 near-balanced ones: the two panels were almost the same, so agreement between
+them would have meant little. At 15 or more months, the balanced premises make up 85.9% of
+the 1,571 near-balanced ones. Of the 221 near-balanced premises that are not in the
+balanced panel, 129 first appeared in 2024-02 or 2024-03, so the check tests exactly the
+intake described above.
+
+The rule was changed after the panel sizes were measured, but before any price was
+analysed.
 
 ## The window is the first control
 

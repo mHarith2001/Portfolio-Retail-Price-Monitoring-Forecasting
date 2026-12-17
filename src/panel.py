@@ -7,7 +7,7 @@ survey. Presence is counted after the load rules in load.py.
     cells          item x premise x month record counts, after the load rules
     raw_presence   months present per premise before the load rules (comparison only)
     presence       months present per premise, from cells
-    assign_panels  balanced (every month) and near-balanced (at least 75% of months)
+    assign_panels  balanced (every month) and near-balanced (at least 15 of 24 months)
 
 Self-check: python src/panel.py
 """
@@ -19,7 +19,7 @@ import pyarrow.parquet as pq
 
 import load
 
-NEAR_BALANCED_SHARE = 0.75  # at least 18 of 24 months
+NEAR_BALANCED_SHARE = 0.625  # at least 15 of 24 months; at 18 the two panels were 95.7% the same
 
 
 def cells(months, item_lookup, premise_lookup, raw_dir=load.RAW_DIR):
@@ -60,7 +60,7 @@ def _selftest():
     p = assign_panels(presence(c), 4)
     assert p["months_present"].to_dict() == {1: 4, 2: 3, 3: 1}
     assert p.index[p.balanced].tolist() == [1] and p.index[p.near_balanced].tolist() == [1, 2]
-    assert math.ceil(NEAR_BALANCED_SHARE * 24) == 18
+    assert math.ceil(NEAR_BALANCED_SHARE * 24) == 15
     print("panel.py self-check: all assertions passed")
 
 
