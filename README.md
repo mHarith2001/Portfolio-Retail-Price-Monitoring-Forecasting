@@ -2,9 +2,9 @@
 
 *Malaysian Retail Price Variance and Surveillance Targeting*
 
-Work in progress: the data is downloaded and checked, the 24-item basket is fixed, and the
-premise panel is built. The first price measure, the spread between premises (Q1), is in
-review.
+Work in progress: the data is downloaded and checked, the 24-item basket is fixed, the
+premise panel is built, and the spread between premises (Q1) is measured. The comparison
+between states (Q2) is in review.
 
 ## The question
 
@@ -34,6 +34,16 @@ This project makes no inflation claim of any kind.
 ## Method
 
 How the 24 items were chosen: [`docs/basket_selection.md`](docs/basket_selection.md).
+
+**Comparing states (Q2).** Each premise gets one value per item, the median of its monthly
+prices, and the states are compared with a Kruskal-Wallis test, which works on ranks and
+does not need bell-shaped prices. Epsilon-squared, the share of the variation that lies
+between states, sits next to every p-value. Dunn's test finds which pairs of states differ,
+and the Benjamini-Hochberg method corrects all 2,904 p-values together. The test assumes
+independent observations, which holds only in part: one value per premise removes the
+repeated records of a shop, but shops in the same town or chain can still move together, so
+the p-values are a guide rather than exact. Details:
+[`docs/statistical_method.md`](docs/statistical_method.md).
 
 ## Did the forecast beat a naive baseline?
 
