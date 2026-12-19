@@ -1,4 +1,4 @@
-# Never committed (prep 06 §4). The * form lets data/raw/.gitkeep be tracked.
+# Raw and interim data are never committed. The * form lets data/raw/.gitkeep be tracked.
 data/raw/*
 !data/raw/.gitkeep
 data/interim/*

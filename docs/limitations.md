@@ -29,8 +29,8 @@ and the file the figure comes from.
   (`data/outputs/profile_by_month.csv`). A series crossing that point would partly measure
   the redesign rather than prices. The findings describe the survey as it was in the
   window, not the current panel.
-- **The window cannot start earlier.** In 11 of the 12 months of 2022, the same shop, item
-  and date appear more than once: 76 to 3,273 duplicated keys a month. From January 2023 to
+- **The window cannot reach into 2022.** In 11 of the 12 months of 2022, some combinations
+  of shop, item and date appear more than once: 76 to 3,273 of them a month. From January 2023 to
   August 2026, 44 months, there are none (`data/outputs/profile_by_month.csv`). A duplicate
   counts a shop twice in any average, so the window starts after them.
 - **Some rows describe items the lookup does not know.** 976,033 of the 59,029,299 rows in
