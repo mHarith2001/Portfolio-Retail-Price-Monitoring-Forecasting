@@ -3,8 +3,8 @@
 *Malaysian Retail Price Variance and Surveillance Targeting*
 
 Work in progress: the data is downloaded and checked, the 24-item basket is fixed, the
-premise panel is built, and the spread between premises (Q1) is measured. The comparison
-between states (Q2) is in review.
+premise panel is built, the spread between premises (Q1) is measured and the states are
+compared (Q2). Price stability over time (Q3) is in review.
 
 ## The question
 
@@ -44,6 +44,16 @@ independent observations, which holds only in part: one value per premise remove
 repeated records of a shop, but shops in the same town or chain can still move together, so
 the p-values are a guide rather than exact. Details:
 [`docs/statistical_method.md`](docs/statistical_method.md).
+
+**Price stability (Q3).** For each premise and item, the CV of its monthly prices over every
+run of 6 months shows how much that shop's price moved; a shop that kept its price scores 0.
+Missing months are never filled in: a run with one missing month uses the other five and is
+flagged, and a run with two or more missing is dropped. Each item and state gets the median
+score of its premises, and the pairs are ranked into a targeting list. A pair near the top
+warrants continued surveillance; it does not mean that any shop is overcharging, and no
+premise is named. The ranking is checked without the flagged runs, with 3- and 12-month runs,
+and with the IQR instead of the CV:
+[`notebooks/07_stability.ipynb`](notebooks/07_stability.ipynb).
 
 ## Did the forecast beat a naive baseline?
 

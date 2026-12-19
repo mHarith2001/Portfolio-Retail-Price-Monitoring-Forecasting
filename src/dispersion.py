@@ -8,9 +8,12 @@ outweigh one priced weekly.
     flag_outliers         marks records outside their item's bounds (flagged, never dropped at load)
     premise_month_prices  one price per item, premise and month
     cell_spread           per item, state and month: premises, median, IQR, P90 - P10, CV
+    rolling_spread        per item and premise: CV and IQR share over a moving window of months (Q3)
 
 Self-check: python src/dispersion.py
 """
+import warnings
+
 import numpy as np
 import pandas as pd
 
@@ -54,6 +57,22 @@ def cell_spread(prices, min_premises):
     return out
 
 
+def rolling_spread(wide, window):
+    """Rolling CV and IQR share for each row of a wide price table (one row per item and
+    premise, one column per month, in order). No month is filled: a position is computed when
+    no month is missing, or when exactly one is missing and the window is 6 months or longer.
+    Returns three arrays of rows x positions: cv, iqr_share (IQR / median) and missing months."""
+    blocks = np.lib.stride_tricks.sliding_window_view(wide.to_numpy(float), window, axis=1)
+    missing = np.isnan(blocks).sum(axis=2)
+    ok = (missing == 0) | ((missing == 1) & (window >= 6))
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)  # windows with too few months are discarded below
+        cv = np.nanstd(blocks, axis=2, ddof=1) / np.nanmean(blocks, axis=2)
+        q25, q50, q75 = np.nanpercentile(blocks, [25, 50, 75], axis=2)
+    # Rounded so an unchanged price gives exactly 0, not 1e-16 floating-point noise that would rank it
+    return np.where(ok, cv.round(9), np.nan), np.where(ok, ((q75 - q25) / q50).round(9), np.nan), missing
+
+
 def _selftest():
     rows = pd.DataFrame({"item_code": [1] * 8, "state": ["A"] * 8, "premise_code": [1, 1, 2, 3, 4, 5, 6, 7],
                          "period": ["m"] * 8, "price": [10.0, 12.0, 10.0, 10.0, 12.0, 12.0, 11.0, 500.0]})
@@ -66,6 +85,18 @@ def _selftest():
     assert s["iqr"].item() == 1.5 and round(s["cv"].item(), 4) == round(np.std([11, 10, 10, 12, 12, 11], ddof=1) / 11, 4)
     t = cell_spread(p, min_premises=8)
     assert t["status"].item() == "suppressed_thin" and np.isnan(t["iqr"].item()) and t["median"].item() == 11.0
+
+    # rolling_spread: full window, one missing month (kept at 6, dropped at 3), two missing (dropped)
+    nan = np.nan
+    w = pd.DataFrame([[1, 2, 3, 4, 5, 6], [1, 2, nan, 4, 5, 6], [1, nan, nan, 4, 5, 6]], dtype=float)
+    cv, iq, miss = rolling_spread(w, 6)
+    assert cv.shape == (3, 1) and miss[:, 0].tolist() == [0, 1, 2]
+    assert np.isclose(cv[0, 0], np.std([1, 2, 3, 4, 5, 6], ddof=1) / 3.5) and np.isclose(iq[0, 0], (4.75 - 2.25) / 3.5)
+    assert np.isclose(cv[1, 0], np.std([1, 2, 4, 5, 6], ddof=1) / 3.6) and np.isnan(cv[2, 0]) and np.isnan(iq[2, 0])
+    flat, _, _ = rolling_spread(pd.DataFrame([[0.55] * 6]), 6)  # np.nanstd gives about 1e-16 here, not 0
+    assert flat[0, 0] == 0.0  # an unchanged price scores exactly 0
+    cv3, _, _ = rolling_spread(w, 3)
+    assert cv3.shape == (3, 4) and np.isnan(cv3[1, :3]).all() and np.isclose(cv3[1, 3], np.std([4, 5, 6], ddof=1) / 5)
     print("dispersion.py self-check: all assertions passed")
 
 
