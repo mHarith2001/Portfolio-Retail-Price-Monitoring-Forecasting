@@ -167,7 +167,8 @@ the state comparison runs on a geographically reshaped sample. Details:
 3. Each module in `src/` checks itself when run directly, for example `python src/evaluation.py`.
 
 `data/outputs/` holds the results the notebooks write, so a rerun can be compared with them
-file by file.
+file by file. Every column of those files, and of the published files the analysis reads, is
+described in [`docs/data_dictionary.md`](docs/data_dictionary.md).
 
 ## Limitations
 
