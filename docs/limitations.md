@@ -58,12 +58,20 @@ and the file the figure comes from.
   flagged prices form a steady second price level; for them, keeping or leaving out the
   flags changes the spread a lot, and both versions are reported.
 
+- **The lookups are a fixed version.** Which rows are dropped, and each shop's state, come from
+  the two lookup files as downloaded on 2026-12-15. The publisher has replaced both since. The
+  repository keeps the versions used, in `data/lookups/`, so the results can be rebuilt. Whether a
+  newer lookup would change any result was not tested.
+
 ## The method
 
 - **The panel keeps 74% of the premises, unevenly.** Every price question uses only the
   1,350 premises surveyed in all 24 months, 74.1% of the full sample. States kept between
   49.7% and 100% of their premises ([`panel_report.md`](panel_report.md)), so the state
   comparison runs on a geographically reshaped sample, not a smaller copy of the full one.
+  Repeating Q1, Q2 and Q3 on 1,571 premises surveyed in at least 15 months left every headline
+  finding unchanged, but the two panels share 85.9% of their premises, so that check is limited
+  ([`panel_report.md`](panel_report.md)).
 - **Two states rest on 15 premises each.** W.P. Putrajaya and W.P. Labuan have 15 balanced
   premises each, against 150 in Sarawak. Their pairwise comparisons are the least reliable in
   the study and are marked in `data/outputs/q2_dunn_pairs.csv`

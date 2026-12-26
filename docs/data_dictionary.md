@@ -3,10 +3,11 @@
 This page describes every column in two sets of files:
 
 1. **The published files the analysis reads.** These are the PriceCatcher files from the
-   Malaysian government's open data portal. They are downloaded into `data/raw/` and never
-   committed.
-2. **The files this repository commits.** These are the results in `data/outputs/` and the
-   CSV files in `docs/`.
+   Malaysian government's open data portal. The monthly price files are downloaded into
+   `data/raw/` and never committed. The two lookup files are kept in `data/lookups/`, because
+   the publisher has replaced the versions used here.
+2. **The files this repository makes.** These are the results in `data/outputs/` and the CSV
+   files in `docs/`.
 
 ## Words used on this page
 
@@ -26,11 +27,11 @@ This page describes every column in two sets of files:
 | RM | Malaysian ringgit. Every price and every price gap is in RM. |
 | True / False | A yes/no column. True means yes. |
 
-## 1. Published files (not committed)
+## 1. Published files
 
 Source: PriceCatcher, published by KPDN and DOSM under the CC BY 4.0 licence. Notebook
-`01_acquisition.ipynb` downloads them, and `docs/provenance.csv` records the address, size
-and hash of each file.
+`01_acquisition.ipynb` downloads the monthly files and checks all 58 files, and
+`docs/provenance.csv` records the address, size and hash of each one.
 
 ### Monthly price files, `pc_YYYY-MM.parquet`
 
@@ -48,9 +49,10 @@ The files up to 2023-01 store the two codes as smaller whole-number types than l
 The loader converts all of them to the same type and stops if a file has any other layout
 (`src/load.py`).
 
-### Item lookup, `lookup_item.parquet`
+### Item lookup, `data/lookups/lookup_item.parquet`
 
-One row per item.
+One row per item, plus a placeholder row with code -1. An exact copy of the file as downloaded on
+2026-12-15. A sample is in `docs/samples/`.
 
 | Column | Meaning | Used |
 |---|---|---|
@@ -60,52 +62,58 @@ One row per item.
 | `item_group` | The broad group, for example drinks or fresh goods (8 groups). | Yes |
 | `item_category` | The finer category inside a group. | Yes, for the basket choice |
 
-### Premise lookup, `lookup_premise.parquet`
+### Premise lookup, `data/lookups/lookup_premise.parquet`
 
-One row per premise.
+One row per premise, plus a placeholder row with code -1 ("Unknown Premise"). An exact copy of
+the file as downloaded on 2026-12-15. A sample is in `docs/samples/`.
 
 | Column | Meaning | Used |
 |---|---|---|
 | `premise_code` | The premise's code. | Yes, to join |
-| `premise` | The premise's name. | No. No premise is named anywhere in this repository. |
+| `premise` | The premise's name. | No. No result names a premise. |
 | `address` | The premise's address. | No |
 | `premise_type` | The kind of premise, for example a hypermarket or a wet market. One value has a trailing space, which the loader removes. | No |
 | `state` | One of Malaysia's 16 states and federal territories. | Yes |
 | `district` | The district inside the state. | No |
 
-## 2. Committed files
+## 2. Files this repository makes
 
-The notebook that writes each file is named in its heading. Notebooks `02` to `08` read the
+The notebook that writes each file is named in its heading. Notebooks `02` to `08` and `10` read the
 published files only through the load rules in `src/load.py`: rows whose item or premise is
 missing from a lookup are dropped, and so are placeholder premise codes of 0 or below. Each
 drop is counted in [`load_log.md`](load_log.md).
 
 ### `docs/provenance.csv` (notebook 01)
 
-One row per downloaded file.
+One row per published file.
 
 | Column | Meaning |
 |---|---|
-| `source_id` | A short name for the source: one for the monthly price files and one for each lookup. |
+| `source_id` | A short name for the source: `C-DS-01` for the monthly price files, `C-DS-02` for the item lookup and `C-DS-03` for the premise lookup. |
 | `filename` | The file's name. |
-| `url` | The address it was downloaded from. |
+| `url` | The address it was downloaded from. For the two lookups, that address now gives a newer version. |
 | `period` | The month the file covers, or `static` for a lookup. |
 | `retrieval_date` | The day it was downloaded. |
 | `bytes` | The file's size. |
 | `row_count` | The number of rows in the file. |
 | `licence` | The licence the publisher gives. |
-| `file_hash` | The file's SHA-256 hash, a fingerprint that changes if a single byte changes. A rerun checks every monthly file against it. |
+| `file_hash` | The file's SHA-256 hash, a fingerprint that changes if a single byte changes. A rerun checks every file against it and stops if one differs. |
 
 ### `docs/provenance-amendment_2026-12-15.csv` (notebook 01)
 
 The two lookup files changed at the publisher after they were first recorded. This file
-records their new versions. Its columns are those of `provenance.csv`, plus:
+records the versions the analysis uses, which are the ones in `data/lookups/`. Its columns are those of `provenance.csv`, plus:
 
 | Column | Meaning |
 |---|---|
 | `superseded_hash` | The hash of the earlier version. |
 | `superseded_retrieval_date` | The day the earlier version was downloaded. |
 | `amendment_reason` | Why the record changed. |
+
+### `docs/samples/lookup_item_sample.csv` and `lookup_premise_sample.csv` (notebook 01)
+
+The 8 rows with the lowest codes in each lookup, so the columns can be seen without running
+anything. The columns are those of the two lookups above.
 
 ### `history_probe.csv` (notebook 01)
 
@@ -396,6 +404,32 @@ The same score for each basket item over all states.
 | `item_code`, `item_name`, `item_group`, `unit` | The item. |
 | `premises`, `score_cv`, `p90_cv`, `share_no_change` | As in the item and state table. |
 | `rank` | The item's rank by `score_cv`, 1 = the least stable. |
+
+### `near_balanced_findings.csv` (notebook 10)
+
+Whether the main findings of questions 1 to 3 also hold on the near-balanced panel. One row per
+finding ([`panel_report.md`](panel_report.md)).
+
+| Column | Meaning |
+|---|---|
+| `check` | The finding's number. `A`: a headline finding, which must be true as worded. `B`: a headline number, which must stay within a set margin. `C`: a whole ranking, which must agree between the panels. |
+| `finding` | The finding. |
+| `balanced` | What the balanced panel gives. Blank for `C`, which compares the two panels. |
+| `near_balanced` | What the near-balanced panel gives. For `C`, the Spearman correlation between the two panels' rankings. |
+| `holds` | True when the finding passes its rule on the near-balanced panel. |
+
+### `near_balanced_by_item.csv` (notebook 10)
+
+Each basket item's main figures on both panels. Columns ending in `_near` are from the
+near-balanced panel; the others are from the balanced panel.
+
+| Column | Meaning |
+|---|---|
+| `item_code`, `item_name`, `item_group`, `unit` | The item. |
+| `premises`, `premises_near` | Premises with a value for the item in question 2. |
+| `iqr_rel`, `iqr_rel_near` | As in `q1_spread_by_item.csv`. |
+| `epsilon_sq`, `epsilon_sq_near` | As in `q2_kruskal_by_item.csv`. |
+| `score_cv`, `score_cv_near` | As in `q3_stability_by_item.csv`. |
 
 ### `q4_forecasts.csv` (notebook 08)
 

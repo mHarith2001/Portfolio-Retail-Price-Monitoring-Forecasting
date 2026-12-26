@@ -62,8 +62,16 @@ first downloaded on 2026-09-05. The two lookup files (items and premises) change
 publisher in between, so the analysis uses the 2026-12-15 versions. This mix is deliberate,
 and `docs/provenance.csv` records the version and hash of every file.
 
+**The two lookup files are kept in this repository.** The publisher has replaced both again
+since (the premise lookup on 2026-12-21, the item lookup most recently on 2026-12-23), so the
+versions used here can no longer be downloaded. Exact copies are in `data/lookups/`, and the
+notebooks read those. To see their columns without running anything, open the 8-row samples in
+[`docs/samples/`](docs/samples/). The premise lookup lists shop names and addresses, as the
+publisher releases them; no result here names a shop.
+
 The MIT licence (see `LICENSE`) covers only the code and documentation in this repository.
-It does not cover the PriceCatcher data, which stays under CC BY 4.0.
+It does not cover the PriceCatcher data, which stays under CC BY 4.0. That includes the two
+lookup files and the samples taken from them.
 
 ## What this analysis is NOT
 
@@ -150,21 +158,31 @@ can look like a change in prices. So every price question uses only the 1,350 pr
 surveyed in all 24 months of the window. That removes 25.9% of the premises, 9.4% of the
 price records and 21.0% of the item-premise pairs. All 16 states keep at least 15
 premises, but states kept their premises at very different rates, from 49.7% to 100%, so
-the state comparison runs on a geographically reshaped sample. Details:
-[`docs/panel_report.md`](docs/panel_report.md).
+the state comparison runs on a geographically reshaped sample.
+
+To test whether the answers depend on that choice of shops, the main results of Q1, Q2 and Q3
+were repeated on a wider panel: the 1,571 premises surveyed in at least 15 of the 24 months.
+How to judge agreement was written down first. **Every headline finding holds on both
+panels.** The two share 85.9% of their premises, so this shows that the findings do not hang on
+the 221 extra shops, not that they would hold for any set of shops. Details:
+[`docs/panel_report.md`](docs/panel_report.md) and
+[`notebooks/10_panel_check.ipynb`](notebooks/10_panel_check.ipynb).
 
 ## Reproducing this
 
 1. Install Python 3.13 and the pinned packages: `pip install -r requirements.txt`.
-2. Run the notebooks in `notebooks/` in order, 01 to 09.
-   - **01** downloads the 58 files listed in `docs/provenance.csv` into `data/raw/`, which is
-     never committed, and checks each file's hash. It stops if a monthly price file differs
-     from the one recorded.
-   - **02 to 08** read `data/raw/` only through `src/load.py`, which applies the load rules.
-     Each month is reduced before the next is read, so every stage stays far below 1 GB of
-     memory ([`docs/load_log.md`](docs/load_log.md)).
+2. Run the notebooks in `notebooks/` in order, 01 to 10.
+   - **01** downloads the 56 monthly price files into `data/raw/`, which is never committed.
+     It checks them and the two lookup files in `data/lookups/` against the hashes in
+     `docs/provenance.csv`, and stops if any file differs.
+   - **02 to 08, and 10**, read the monthly files and the lookups only through `src/load.py`,
+     which applies the load rules.
+     Each month is reduced before the next is read, so the full window is never in memory at
+     once. The heaviest notebooks still need about 1.4 GB
+     ([`docs/load_log.md`](docs/load_log.md)).
    - **09** draws the figures from the committed results alone, so it runs without the raw data.
 3. Each module in `src/` checks itself when run directly, for example `python src/evaluation.py`.
+   The exception is `src/acquisition.py`, the download step that notebook 01 runs.
 
 `data/outputs/` holds the results the notebooks write, so a rerun can be compared with them
 file by file. Every column of those files, and of the published files the analysis reads, is

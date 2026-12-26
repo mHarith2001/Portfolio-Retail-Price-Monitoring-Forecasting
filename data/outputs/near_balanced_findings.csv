@@ -1,0 +1,16 @@
+check,finding,balanced,near_balanced,holds
+A1,"Q1: potatoes, dried chillies and onions spread the most; the two Dutch Lady items the least","widest [129, 1131, 1899], narrowest [2009, 2010]","widest [129, 1131, 1899], narrowest [2009, 2010]",True
+A2,Q1: dry and fresh goods are the widest groups; drinks and milk and baby products the narrowest,widest BARANGAN KERING and BARANGAN SEGAR; narrowest SUSU DAN BARANGAN BAYI and MINUMAN,widest BARANGAN KERING and BARANGAN SEGAR; narrowest SUSU DAN BARANGAN BAYI and MINUMAN,True
+A3,"Q2: shops inside a state differ more than states do, for every item",24 of 24 items below 0.5,24 of 24 items below 0.5,True
+A4,Q2: every item differs between states after the correction,24 of 24 items,24 of 24 items,True
+A5,Q3: lime is the least stable ranked item in every state,16 of 16 states,16 of 16 states,True
+A6,Q3: lime and ginger fill the top 20 item and state pairs,"LIMAU KASTURI 16, HALIA BASAH (TUA) 4","LIMAU KASTURI 16, HALIA BASAH (TUA) 4",True
+A7,Q3: the same 8 packaged items have a typical score of 0,"8 items: [292, 293, 1145, 1507, 1572, 1591, 1629, 1636]","8 items: [292, 293, 1145, 1507, 1572, 1591, 1629, 1636]",True
+B1,"Q1: spread of the three widest items, share of the price (median)",0.314,0.304,True
+B2,"Q1: spread of the two Dutch Lady items, share of the price (median)",0.056,0.059,True
+B3,Q2: largest epsilon-squared,0.328,0.310,True
+B4,Q2: items with an epsilon-squared below 0.10,12,12,True
+C1,Q1: order of the items by spread (Spearman),,0.995,True
+C2,Q2: order of the items by epsilon-squared (Spearman),,0.979,True
+C3,Q3: order of the items by stability score (Spearman),,0.999,True
+C4,Q3: order of the 382 item and state pairs ranked on both panels (Spearman),,0.985,True

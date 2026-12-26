@@ -3,18 +3,23 @@
 Prerequisites:
     - Python 3.13 with pandas and pyarrow (see requirements.txt)
     - Monthly files in data/raw/ named pc_YYYY-MM.parquet (src/acquisition.py)
+    - The two lookup files in data/lookups/, kept in the repository exactly as used
 
-Rules implemented (each one closes a defect measured in the acquired files):
-    cast_fact             prep 02 §1.2   three physical schema variants -> one typed schema
-    repair_premise_lookup prep 02 §3.1   NaN drop -> integral assert -> int64 -> distinct assert
-    strip_premise_type    prep 02 §3.2   'Pasar Basah' vs 'Pasar Basah '
-    drop_orphan_items     prep 02 §1.4.2 drop item codes missing from the item lookup, log counts
+Rules implemented (each one closes a defect measured in the acquired files; the rows they
+remove are counted in docs/load_log.md):
+    load_lookups          read both lookups and repair the premise lookup
+    read_month            read one monthly file, always through cast_fact
+    cast_fact             three physical schema variants -> one typed schema
+    repair_premise_lookup NaN drop -> integral assert -> int64 -> distinct assert
+    strip_premise_type    one type stored twice: 'Pasar Basah' vs 'Pasar Basah '
+    drop_orphan_items     drop item codes missing from the item lookup, log counts
     drop_orphan_premises  same rule for premise codes missing from the premise lookup
                           (decided 2026-12-16: one premise code is absent from the 2026-12-15 lookup)
     drop_placeholder_premises  drop premise codes of 0 or below (the lookup's -1 "Unknown Premise"
                           has no state), counted apart from unmatched premises (decided 2026-12-17)
-    load_window          prep 05 §0.2   monthly chunk loop: aggregate each month, never concat raw
-    mask_source_gaps     prep 05 §0.5   2024-08 prices set missing for MINUMAN and PRODUK KEBERSIHAN
+    load_window           monthly chunk loop: aggregate each month, never concat raw
+    mask_source_gaps      2024-08 prices set missing for MINUMAN and PRODUK KEBERSIHAN, which
+                          were barely surveyed that month (docs/limitations.md)
                           (decided 2026-12-17); call it inside the aggregate, before any price measure
 
 Self-check: python src/load.py
@@ -27,11 +32,13 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-RAW_DIR = Path(__file__).resolve().parents[1] / "data" / "raw"
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+RAW_DIR = DATA_DIR / "raw"
+LOOKUP_DIR = DATA_DIR / "lookups"
 FACT_COLUMNS = ["date", "premise_code", "item_code", "price"]
 TYPED = pa.schema([("date", pa.date32()), ("premise_code", pa.int64()),
                    ("item_code", pa.int64()), ("price", pa.float64())])
-# prep 02 §1.2: physical types of (date, premise_code, item_code, price) by period
+# the publisher changed its column types twice: physical types of (date, premise_code, item_code, price) by period
 VARIANTS = {
     "2022": ("timestamp[us]", "int32", "int32", "double"),
     "2023-01": ("date32[day]", "int32", "int32", "double"),
@@ -59,8 +66,13 @@ def cast_fact(table, period):
     after = (first.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
     span = pc.min_max(out["date"]).as_py()
     if out.num_rows and (span["min"] < first or span["max"] >= after):
-        raise ValueError(f"{period}: dates {span['min']}..{span['max']} leave the month (D1.4); load halted")
+        raise ValueError(f"{period}: dates {span['min']}..{span['max']} leave the month; load halted")
     return out
+
+
+def read_month(period, raw_dir=RAW_DIR):
+    """Read one monthly file as a typed table."""
+    return cast_fact(pq.read_table(raw_dir / f"pc_{period}.parquet", columns=FACT_COLUMNS), period)
 
 
 def repair_premise_lookup(lp):
@@ -81,6 +93,14 @@ def strip_premise_type(lp):
     before = lp["premise_type"].nunique()
     lp = lp.assign(premise_type=lp["premise_type"].str.strip())
     return lp, before, lp["premise_type"].nunique()
+
+
+def load_lookups(lookup_dir=LOOKUP_DIR):
+    """Return (item lookup, repaired premise lookup, dict of what the repair changed)."""
+    lp, null_rows = repair_premise_lookup(pd.read_parquet(lookup_dir / "lookup_premise.parquet"))
+    lp, before, after = strip_premise_type(lp)
+    return (pd.read_parquet(lookup_dir / "lookup_item.parquet"), lp,
+            {"null_rows": null_rows, "types_before": before, "types_after": after})
 
 
 def _drop(df, drop, key):
@@ -112,11 +132,11 @@ def drop_orphan_premises(df, premise_lookup):
 
 
 def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir=RAW_DIR):
-    """Chunk loop (prep 05 §0.2). Returns (appended aggregates, per-month load log).
+    """Chunk loop, one month in memory at a time. Returns (appended aggregates, per-month load log).
 
     columns   lookup columns to join, e.g. ["state", "unit", "item_group"]
     aggregate callable(month_frame, period) -> small DataFrame at the analysis grain
-    The lookups must already be repaired (repair_premise_lookup, strip_premise_type).
+    The lookups come from load_lookups.
     """
     item_cols = [c for c in columns if c in item_lookup.columns]
     prem_cols = [c for c in columns if c in premise_lookup.columns and c not in item_cols]
@@ -124,8 +144,7 @@ def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir
         raise ValueError(f"columns not in either lookup: {columns}")
     parts, log = [], []
     for period in months:
-        table = pq.read_table(raw_dir / f"pc_{period}.parquet", columns=FACT_COLUMNS)
-        df, items = drop_orphan_items(cast_fact(table, period).to_pandas(), item_lookup)
+        df, items = drop_orphan_items(read_month(period, raw_dir).to_pandas(), item_lookup)
         df, placeholders = drop_placeholder_premises(df)
         df, premises = drop_orphan_premises(df, premise_lookup)
         entry = {"period": period, "rows_in": items["rows_in"],
@@ -145,7 +164,7 @@ def load_window(months, columns, aggregate, item_lookup, premise_lookup, raw_dir
         entry["frame_mb"] = round(df.memory_usage(deep=True).sum() / 1e6, 1)
         parts.append(aggregate(df, period))
         log.append(entry)
-        del df, table
+        del df
     return pd.concat(parts, ignore_index=True), pd.DataFrame(log)
 
 
@@ -175,7 +194,7 @@ def _selftest():
     out = cast_fact(month("2022-03", pa.timestamp("us"), pa.int32(), ts), "2022-03")
     assert out.schema == TYPED and out["date"].to_pylist() == [datetime.date(2022, 3, d) for d in (1, 15, 20, 31)]
     for bad in (lambda: cast_fact(month("2024-01", pa.timestamp("us"), pa.int64(), ts), "2024-01"),  # wrong variant
-                lambda: cast_fact(month("2022-02", pa.timestamp("us"), pa.int32(), ts), "2022-02")):  # D1.4
+                lambda: cast_fact(month("2022-02", pa.timestamp("us"), pa.int32(), ts), "2022-02")):  # dates outside the month
         try:
             bad()
             raise AssertionError("expected a halt")
@@ -198,6 +217,10 @@ def _selftest():
     assert list(kept["premise_code"]) == [1] and entry["rows_dropped"] == 1 and entry["codes_dropped"] == 1
 
     with tempfile.TemporaryDirectory() as d:
+        il.to_parquet(Path(d) / "lookup_item.parquet")
+        pd.DataFrame({"premise_code": [1.0, None], "premise_type": ["Pasar Basah ", None]}).to_parquet(Path(d) / "lookup_premise.parquet")
+        items2, premises2, repaired = load_lookups(Path(d))
+        assert items2.equals(il) and premises2["premise_type"].tolist() == ["Pasar Basah"] and repaired["null_rows"] == 1
         pq.write_table(month("2024-05", pa.date32(), pa.int64(),
                              [datetime.date(2024, 5, d) for d in (2, 3, 4, 5)]), Path(d) / "pc_2024-05.parquet")
         agg, log = load_window(["2024-05"], ["unit", "state"], lambda df, p: df.groupby(["state", "unit"],

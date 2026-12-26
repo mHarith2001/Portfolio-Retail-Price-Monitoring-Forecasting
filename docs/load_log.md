@@ -1,8 +1,8 @@
 # Load log
 
 What the load rules removed or flagged in the analysis window (2023-07 to 2025-06), and how
-much memory each stage used. The figures come from `notebooks/04_panel_construction.ipynb`
-and `notebooks/05_dispersion.ipynb`. The rules themselves are in `src/load.py` and
+much memory each notebook needs. The row counts and table sizes come from
+`notebooks/04_panel_construction.ipynb` and `notebooks/05_dispersion.ipynb`. The rules themselves are in `src/load.py` and
 `src/dispersion.py`.
 
 ## Rows removed by the load rules
@@ -75,15 +75,35 @@ records are kept. For every other item it changes by 5.5% or less. Both versions
 
 ## Memory
 
-| Stage | Memory |
+**Size of the tables held in memory:**
+
+| Table | Size |
 |---|---:|
 | Largest single month, after the lookups are joined | 181.0 MB |
 | Basket records for the whole window (notebook 05) | 140.7 MB |
 | Premise, item and month record counts for all items (notebook 04) | 81.8 MB |
 | One price per premise, item and month (notebook 05) | 12.9 MB |
 
-The raw window is never held in one table: each month is reduced before the next is
-read. Every stage stays far below 1 GB.
+**Peak memory of each notebook:** the most its Python process ever held, measured on
+2026-12-26 in a run of all ten notebooks on Windows, rounded to 10 MB. A run three
+days earlier gave figures within 10% of these.
+
+| Notebook | Peak |
+|---|---:|
+| `01_acquisition` | 140 MB |
+| `02_profiling` | 880 MB |
+| `03_basket_selection` | 140 MB |
+| `04_panel_construction` | 860 MB |
+| `05_dispersion` | 1,210 MB |
+| `06_state_comparison` | 1,260 MB |
+| `07_stability` | 1,220 MB |
+| `08_forecast` | 1,300 MB |
+| `09_figures` | 190 MB |
+| `10_panel_check` | 1,350 MB |
+
+The raw window is never held in one table: each month is reduced before the next is read, and
+that loop peaks at about 830 MB. The higher peaks come after it, when notebooks 05 to 08 and 10
+flag extreme prices and build one price per premise and month from 5.2 million basket records.
 
 Source: PriceCatcher, Ministry of Domestic Trade (KPDN) and Department of Statistics
 Malaysia (DOSM), licensed under CC BY 4.0.

@@ -3,8 +3,11 @@ data/raw/*
 !data/raw/.gitkeep
 data/interim/*
 !data/interim/.gitkeep
-# Belt and braces: no parquet anywhere (data/outputs/ uses CSV)
+# No other parquet anywhere (data/outputs/ uses CSV)
 *.parquet
+# The one exception: the two lookup files exactly as used, which the publisher has since changed
+!data/lookups/lookup_item.parquet
+!data/lookups/lookup_premise.parquet
 # Python and notebooks
 __pycache__/
 *.pyc

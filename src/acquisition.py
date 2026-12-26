@@ -1,21 +1,22 @@
-"""Download the PriceCatcher files listed in a provenance CSV and verify them.
+"""Download the monthly PriceCatcher files listed in a provenance CSV, and verify them and the two lookups.
 
 Prerequisites:
-    - Python 3.13 with pyarrow (see requirements.txt)
+    - Python 3.13 with pandas and pyarrow (see requirements.txt)
     - A provenance CSV with the nine fields:
       source_id, filename, url, period, retrieval_date, bytes, row_count, licence, file_hash
+    - The two lookup files in data/lookups/, kept in the repository
     - Network access to storage.data.gov.my
 
 Usage:
     python src/acquisition.py <provenance.csv> <raw_dir> <result.csv>
 
-Rules (prep 01 §5, prep 06 §3.1):
-    - Monthly files (C-DS-01) must match the recorded SHA-256 exactly. Any mismatch
+Rules:
+    - Monthly files (source_id C-DS-01) must match the recorded SHA-256 exactly. Any mismatch
       makes the run exit non-zero: the build stops and the mismatch is reported.
-    - Lookups (C-DS-02, C-DS-03) changed at the publisher after 2026-09-05. Their new
-      hash, size and row count are recorded, not compared.
-    - The physical schema of every monthly file must be one of the three variants
-      in prep 02 §1.2, or the run exits non-zero.
+    - Lookups (source_id C-DS-02, C-DS-03) are never downloaded: the publisher has replaced the
+      versions used here, so the repository keeps them. They must match their recorded SHA-256 too.
+    - The physical schema of every monthly file must be one of the three in
+      SCHEMA_VARIANTS below, or the run exits non-zero.
 """
 import csv
 import datetime
@@ -26,10 +27,12 @@ from pathlib import Path
 
 import pyarrow.parquet as pq
 
+from load import LOOKUP_DIR
+
 FIELDS = ["source_id", "filename", "url", "period", "retrieval_date",
           "bytes", "row_count", "licence", "file_hash"]
 
-# prep 02 §1.2: (date, premise_code, item_code, price) physical types
+# the publisher changed its column types twice: types of (date, premise_code, item_code, price)
 SCHEMA_VARIANTS = {
     ("timestamp[us]", "int32", "int32", "double"): "2022",
     ("date32[day]", "int32", "int32", "double"): "2023-01",
@@ -82,14 +85,15 @@ def main(provenance, raw_dir, result_path):
     today = datetime.date.today().isoformat()
     results, failures = [], []
     for r in rows:
-        path = raw_dir / r["filename"]
-        download(r["url"], path)
+        is_month = r["source_id"] == "C-DS-01"
+        path = (raw_dir if is_month else LOOKUP_DIR) / r["filename"]
+        if is_month:
+            download(r["url"], path)
         meta = pq.read_metadata(path)
         got = {"bytes": path.stat().st_size, "row_count": meta.num_rows, "file_hash": sha256(path)}
-        is_month = r["source_id"] == "C-DS-01"
         variant = schema_variant(path) if is_month else ""
         hash_ok = got["file_hash"] == r["file_hash"]
-        if is_month and not hash_ok:
+        if not hash_ok:
             failures.append(f"HASH MISMATCH {r['filename']}")
         if is_month and variant is None:
             failures.append(f"UNKNOWN SCHEMA {r['filename']}")

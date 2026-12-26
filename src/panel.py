@@ -15,7 +15,6 @@ import math
 
 import pandas as pd
 import pyarrow.compute as pc
-import pyarrow.parquet as pq
 
 import load
 
@@ -33,9 +32,8 @@ def cells(months, item_lookup, premise_lookup, raw_dir=load.RAW_DIR):
 
 def raw_presence(months, raw_dir=load.RAW_DIR):
     """Months present per premise from any row before the load rules drop anything."""
-    seen = [pd.DataFrame({"premise_code": pc.unique(load.cast_fact(
-                pq.read_table(raw_dir / f"pc_{p}.parquet", columns=load.FACT_COLUMNS), p)["premise_code"]).to_numpy(),
-                "period": p}) for p in months]
+    seen = [pd.DataFrame({"premise_code": pc.unique(load.read_month(p, raw_dir)["premise_code"]).to_numpy(), "period": p})
+            for p in months]
     return pd.concat(seen).groupby("premise_code")["period"].nunique().rename("months_present")
 
 
