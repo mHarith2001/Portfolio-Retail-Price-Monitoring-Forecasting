@@ -98,7 +98,7 @@ and the file the figure comes from.
   counted. Every forecast score, in the README, in
   [`forecast_evaluation.md`](forecast_evaluation.md) and in `data/outputs/q4_*.csv`, comes
   from this series alone.
-- **The market median is a check, not a forecast.** Notebook 08 (section 10) draws a second
+- **The panel median is a check, not a forecast.** Notebook 08 (section 10) draws a second
   series beside each item: the median over every panel shop that priced the item that
   month. If a few shops in the fixed set pushed the average, the median would not follow,
   and the two lines would part. The check finds no sign of that, but it cannot detect an
