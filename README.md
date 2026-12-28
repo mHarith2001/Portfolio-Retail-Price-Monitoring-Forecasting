@@ -2,8 +2,7 @@
 
 *Malaysian Retail Price Variance and Surveillance Targeting*
 
-Work in progress: all four questions are answered, and the figures and the limitations are
-written. A final review is still to come.
+All four questions are answered, and the figures and the limitations are written.
 
 ## The question
 

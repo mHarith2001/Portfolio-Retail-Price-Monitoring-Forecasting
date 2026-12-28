@@ -29,9 +29,11 @@ The tests run in this order:
 | S3 months | Recorded in all 24 months | 455 | 308 |
 | S4 unit | One unit of measure per item, so prices compare like with like | 523 | 308 |
 
-308 items pass all four. "Median month" is the median of an item's 24 monthly counts: half
-the months are above it and half below. The reason for using it is in the section on the
-August 2024 gap below.
+308 items pass all four. "Median month" is the median of an item's monthly counts over the
+months in which it was recorded: at least half of those months have that count or more, and
+at least half have it or less. A month with no record is left out, not counted as zero. That
+concerns 68 of the 523 items, and test S3 removes all of them. The reason for using the
+median month is in the section on the August 2024 gap below.
 
 ## Four items from each item group
 
